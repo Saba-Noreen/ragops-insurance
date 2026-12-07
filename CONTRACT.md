@@ -1,0 +1,13 @@
+# CONTRACT
+- Collection: insurance_chunks (size 384, cosine)
+- Embedding model: BAAI/bge-small-en-v1.5, normalize_embeddings=True
+- Query prefix: "Represent this sentence for searching relevant passages: " (queries only, documents get no prefix)
+- Payload fields: doc_id (filename without .pdf), page (1-based), section, text, file_hash, chunk_idx
+- Point ID: uuid5(NAMESPACE_URL, file_hash-page-chunk_idx)
+- POST /embed  {texts:[..], is_query:bool} -> {vectors:[[..]]}
+- POST /search {vector:[..], top_k:int, collection:str|null} -> {results:[{score,doc_id,page,section,text}]}
+- POST /generate {question, contexts:[{doc_id,page,text}]} -> {answer, usage}
+- POST /query {question, top_k?, collection?} -> {answer, abstained, sources:[{doc_id,page,score}], contexts:[text], latency_ms, request_id}
+- Abstain: LLM replies exactly INSUFFICIENT_CONTEXT when the context has no answer
+- Ports: API 8080, Grafana 3000, Prometheus 9090, Qdrant 6333
+- Branches: A = feat/system, B = feat/eval
