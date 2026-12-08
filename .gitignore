@@ -4,3 +4,5 @@ data/qdrant2/
 __pycache__/
 results/*.log
 *.pyc
+data/pdfs/*.txt
+dump.py

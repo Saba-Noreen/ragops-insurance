@@ -1,0 +1,5 @@
+pymupdf
+qdrant-client
+redis
+httpx
+prometheus-client

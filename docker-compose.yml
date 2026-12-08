@@ -1,0 +1,53 @@
+x-app: &app
+  restart: unless-stopped
+  networks: [rag]
+  healthcheck:
+    test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+    interval: 10s
+    timeout: 3s
+    retries: 5
+    start_period: 40s
+
+services:
+  qdrant1:
+    image: qdrant/qdrant:latest
+    command: ./entrypoint.sh --uri http://qdrant1:6335
+    environment: [QDRANT__CLUSTER__ENABLED=true]
+    volumes: ["qdrant1-data:/qdrant/storage"]
+    ports: ["6333:6333"]
+    networks: [rag]
+
+  qdrant2:
+    image: qdrant/qdrant:latest
+    command: ./entrypoint.sh --bootstrap http://qdrant1:6335 --uri http://qdrant2:6335
+    environment: [QDRANT__CLUSTER__ENABLED=true]
+    volumes: ["qdrant2-data:/qdrant/storage"]
+    depends_on: [qdrant1]
+    networks: [rag]
+
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+    networks: [rag]
+
+  embedding:
+    <<: *app
+    build: {context: ., dockerfile: embedding/Dockerfile}
+
+  ingestion:
+    build: {context: ., dockerfile: ingestion/Dockerfile}
+    restart: unless-stopped
+    environment:
+      - QDRANT_URL=http://qdrant1:6333
+      - REDIS_URL=redis://redis:6379/0
+      - EMBEDDING_URL=http://embedding:8000
+    volumes: ["./data:/data:ro"]
+    depends_on: [qdrant1, qdrant2, redis, embedding]
+    networks: [rag]
+
+networks:
+  rag: {}
+
+volumes:
+  qdrant1-data: {}
+  qdrant2-data: {}
