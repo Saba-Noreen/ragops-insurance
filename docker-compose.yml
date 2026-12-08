@@ -45,6 +45,34 @@ services:
     depends_on: [qdrant1, qdrant2, redis, embedding]
     networks: [rag]
 
+  retrieval:
+    <<: *app
+    build: {context: ., dockerfile: retrieval/Dockerfile}
+    environment: [QDRANT_URL=http://qdrant1:6333]
+    depends_on: [qdrant1]
+
+  mock-llm:
+    <<: *app
+    build: {context: ., dockerfile: mock_llm/Dockerfile}
+
+  generation:
+    <<: *app
+    build: {context: ., dockerfile: generation/Dockerfile}
+    env_file: .env
+
+  gateway:
+    <<: *app
+    build: {context: ., dockerfile: gateway/Dockerfile}
+    environment: [SCORE_THRESHOLD=0.50, TOP_K=5]
+    depends_on: [embedding, retrieval, generation]
+
+  nginx:
+    image: nginx:alpine
+    volumes: ["./nginx/nginx.conf:/etc/nginx/nginx.conf:ro"]
+    ports: ["8080:80"]
+    depends_on: [gateway]
+    networks: [rag]
+
 networks:
   rag: {}
 
