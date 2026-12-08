@@ -63,7 +63,7 @@ services:
   gateway:
     <<: *app
     build: {context: ., dockerfile: gateway/Dockerfile}
-    environment: [SCORE_THRESHOLD=0.50, TOP_K=5]
+    environment: [SCORE_THRESHOLD=0.65, TOP_K=3]
     depends_on: [embedding, retrieval, generation]
 
   nginx:
