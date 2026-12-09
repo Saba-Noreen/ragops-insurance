@@ -11,6 +11,12 @@ QDRANT = os.getenv("QDRANT_URL", "http://qdrant1:6333")
 EMB = os.getenv("EMBEDDING_URL", "http://embedding:8000")
 RED = os.getenv("REDIS_URL", "redis://redis:6379/0")
 DEFAULT_COL = os.getenv("COLLECTION", "insurance_chunks")
+TITLES = {
+    "ubl_home": "Home and property insurance policy wordings (fire, burglary, earthquake, flood, riot endorsements)",
+    "ubl_motor": "Motor private car insurance policy wordings",
+    "ubl_travel_domestic": "Domestic air travel insurance policy wordings",
+    "ubl_travel_international": "International travel insurance policy wordings",
+}
 qc = QdrantClient(url=QDRANT, timeout=30)
 r = redis.from_url(RED, socket_timeout=30, socket_connect_timeout=10, health_check_interval=15)
 
@@ -94,7 +100,7 @@ def process(job):
         ptxt = " ".join(raw_txt.split())
         sec = guess_section(raw_txt)
         for ci, ch in enumerate(chunk_words(ptxt, size, ov)):
-            texts.append(ch)
+            texts.append(TITLES.get(doc_id, doc_id) + ". " + ch)
             payloads.append({"doc_id": doc_id, "page": pno, "section": sec, "text": ch,
                              "file_hash": fhash, "chunk_idx": ci})
     if not texts:
