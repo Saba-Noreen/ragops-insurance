@@ -1,0 +1,10 @@
+global: {scrape_interval: 5s}
+rule_files: [alerts.yml]
+scrape_configs:
+  - {job_name: gateway, dns_sd_configs: [{names: [gateway], type: A, port: 8000}]}
+  - {job_name: embedding, dns_sd_configs: [{names: [embedding], type: A, port: 8000}]}
+  - {job_name: retrieval, dns_sd_configs: [{names: [retrieval], type: A, port: 8000}]}
+  - {job_name: generation, dns_sd_configs: [{names: [generation], type: A, port: 8000}]}
+  - {job_name: ingestion, dns_sd_configs: [{names: [ingestion], type: A, port: 8000}]}
+  - {job_name: qdrant, static_configs: [{targets: ["qdrant1:6333", "qdrant2:6333"]}]}
+  - {job_name: cadvisor, static_configs: [{targets: ["cadvisor:8080"]}]}

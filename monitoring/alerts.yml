@@ -1,0 +1,18 @@
+groups:
+- name: rag
+  rules:
+  - alert: HighLatency
+    expr: histogram_quantile(0.95, sum(rate(request_latency_seconds_bucket{service="gateway",endpoint="/query"}[1m])) by (le)) > 5
+    for: 1m
+    labels: {severity: warning}
+    annotations: {summary: "P95 latency above 5s"}
+  - alert: HighErrorRate
+    expr: sum(rate(http_requests_total{service="gateway",status=~"5.."}[1m])) / sum(rate(http_requests_total{service="gateway"}[1m])) > 0.05
+    for: 1m
+    labels: {severity: critical}
+    annotations: {summary: "Gateway error rate above 5%"}
+  - alert: ServiceDown
+    expr: up == 0 or absent(up{job="gateway"} == 1) or absent(up{job="embedding"} == 1) or absent(up{job="retrieval"} == 1) or absent(up{job="generation"} == 1)
+    for: 30s
+    labels: {severity: critical}
+    annotations: {summary: "A service has no healthy replica"}
