@@ -1,0 +1,288 @@
+{
+ "title": "RAG Monitoring",
+ "uid": "rag-monitoring",
+ "schemaVersion": 39,
+ "version": 1,
+ "refresh": "5s",
+ "time": {
+  "from": "now-15m",
+  "to": "now"
+ },
+ "tags": [
+  "rag"
+ ],
+ "panels": [
+  {
+   "id": 1,
+   "type": "timeseries",
+   "title": "Throughput (req/s)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum(rate(http_requests_total{service=\"gateway\",endpoint=\"/query\"}[1m]))",
+     "legendFormat": "req/s",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 0,
+    "y": 0
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "reqps"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 2,
+   "type": "timeseries",
+   "title": "End-to-end latency P50 / P95 / P99",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "histogram_quantile(0.5, sum(rate(request_latency_seconds_bucket{service=\"gateway\",endpoint=\"/query\"}[1m])) by (le))",
+     "legendFormat": "P50",
+     "datasource": "Prometheus"
+    },
+    {
+     "refId": "B",
+     "expr": "histogram_quantile(0.95, sum(rate(request_latency_seconds_bucket{service=\"gateway\",endpoint=\"/query\"}[1m])) by (le))",
+     "legendFormat": "P95",
+     "datasource": "Prometheus"
+    },
+    {
+     "refId": "C",
+     "expr": "histogram_quantile(0.99, sum(rate(request_latency_seconds_bucket{service=\"gateway\",endpoint=\"/query\"}[1m])) by (le))",
+     "legendFormat": "P99",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 12,
+    "y": 0
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "s"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 3,
+   "type": "timeseries",
+   "title": "Stage latency P95 (embedding / retrieval / generation)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "histogram_quantile(0.95, sum(rate(stage_latency_seconds_bucket[1m])) by (le, stage))",
+     "legendFormat": "{{stage}}",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 0,
+    "y": 8
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "s"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 4,
+   "type": "timeseries",
+   "title": "Error rate (5xx)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum(rate(http_requests_total{service=\"gateway\",status=~\"5..\"}[1m])) / sum(rate(http_requests_total{service=\"gateway\"}[1m]))",
+     "legendFormat": "error rate",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 12,
+    "y": 8
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "percentunit"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 5,
+   "type": "timeseries",
+   "title": "CPU per container",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum by (name) (rate(container_cpu_usage_seconds_total{name!=\"\"}[1m]))",
+     "legendFormat": "{{name}}",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 0,
+    "y": 16
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "percentunit"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 6,
+   "type": "timeseries",
+   "title": "Memory per container",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum by (name) (container_memory_usage_bytes{name!=\"\"})",
+     "legendFormat": "{{name}}",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 12,
+    "y": 16
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "bytes"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 7,
+   "type": "timeseries",
+   "title": "LLM tokens/s (input / output)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum by (direction) (rate(llm_tokens_total[1m]))",
+     "legendFormat": "{{direction}}",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 0,
+    "y": 24
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "short"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 8,
+   "type": "stat",
+   "title": "LLM cost (USD, total)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum(llm_cost_usd_total)",
+     "legendFormat": "cost",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 12,
+    "y": 24
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "currencyUSD"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 9,
+   "type": "timeseries",
+   "title": "Ingestion throughput (chunks/s)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum(rate(chunks_indexed_total[1m]))",
+     "legendFormat": "chunks/s",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 0,
+    "y": 32
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "short"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 10,
+   "type": "timeseries",
+   "title": "Abstention rate (/s)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum(rate(abstentions_total[5m]))",
+     "legendFormat": "abstentions/s",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 12,
+    "y": 32
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "short"
+    },
+    "overrides": []
+   }
+  }
+ ]
+}
