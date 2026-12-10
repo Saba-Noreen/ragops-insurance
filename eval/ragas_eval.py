@@ -5,6 +5,7 @@ answer correctness) for ANSWERABLE questions, using a Groq judge model.
 
   export GROQ_API_KEY=...                      # Git Bash.   (use YOUR OWN key, not A's)
   python eval/ragas_eval.py --raw results/baseline_raw.json --limit 10      # small test first
+  python eval/ragas_eval.py --raw results/baseline_raw.json --max-tokens 4096 --reasoning-effort low
   python eval/ragas_eval.py --raw results/baseline_raw.json                  # full run
   python eval/ragas_eval.py --raw results/baseline_raw.json --resume         # fill rows that failed (NaN)
 
@@ -59,6 +60,10 @@ def main():
     ap.add_argument("--raw", required=True)
     ap.add_argument("--out", default="")
     ap.add_argument("--judge", default="openai/gpt-oss-120b")
+    ap.add_argument("--max-tokens", type=int, default=4096,
+                    help="max tokens per judge answer. Too small => LLMDidNotFinishException")
+    ap.add_argument("--reasoning-effort", default="low", choices=["low", "medium", "high", "none"],
+                    help="gpt-oss reasoning models think before answering; low saves tokens. Use none for non-reasoning judges")
     ap.add_argument("--embed-model", default="BAAI/bge-small-en-v1.5")
     ap.add_argument("--batch", type=int, default=5, help="questions per batch")
     ap.add_argument("--pause", type=float, default=30, help="seconds between batches")
@@ -94,7 +99,15 @@ def main():
         print(f"resume: {len(complete)} rows already complete, {len(rows_todo)} to do")
         rows = rows_todo
 
-    llm = LangchainLLMWrapper(ChatGroq(model=a.judge, temperature=0, max_retries=6))
+    kw = dict(model=a.judge, temperature=0, max_retries=6, max_tokens=a.max_tokens)
+    if a.reasoning_effort != "none":
+        kw["reasoning_effort"] = a.reasoning_effort
+    try:
+        chat = ChatGroq(**kw)
+    except TypeError:                                  # older langchain-groq
+        eff = kw.pop("reasoning_effort", None)
+        chat = ChatGroq(**kw, model_kwargs={"reasoning_effort": eff} if eff else {})
+    llm = LangchainLLMWrapper(chat)
     emb = LangchainEmbeddingsWrapper(HuggingFaceEmbeddings(model_name=a.embed_model))
     cfg = RunConfig(max_workers=a.workers, timeout=a.timeout, max_retries=8)
 

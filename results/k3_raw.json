@@ -1,0 +1,52 @@
+[
+ {
+  "id": 1,
+  "category": "simple",
+  "question": "What risks are covered under the motor insurance policy?",
+  "reference": "Loss of or damage to the motor car and accessories by accidental external means; fire, external explosion, self-ignition, lightning or frost; burglary, house-breaking or theft; malicious act; riot, strike; flood, hail, wind, hurricane, cyclone, tornado or typhoon; earthquake, volcanic eruption or other convulsion of nature; and transit by air, road, rail, inland waterway, lift or elevator. Also third-party liability and medical expenses.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "insurance_chunks",
+   "top_k": 3
+  }
+ },
+ {
+  "id": 4,
+  "category": "simple",
+  "question": "How much will the company pay for protection and removal of a disabled motor car?",
+  "reference": "The reasonable cost of protection and removal to the nearest repairers and redelivery to the insured, not exceeding Rs. 500 for any one accident.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "insurance_chunks",
+   "top_k": 3
+  }
+ }
+]
