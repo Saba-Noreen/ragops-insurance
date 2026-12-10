@@ -1,0 +1,575 @@
+[
+ {
+  "id": 1,
+  "category": "simple",
+  "question": "What risks are covered under the motor insurance policy?",
+  "reference": "Loss of or damage to the motor car and accessories by accidental external means; fire, external explosion, self-ignition, lightning or frost; burglary, house-breaking or theft; malicious act; riot, strike; flood, hail, wind, hurricane, cyclone, tornado or typhoon; earthquake, volcanic eruption or other convulsion of nature; and transit by air, road, rail, inland waterway, lift or elevator. Also third-party liability and medical expenses.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": 503,
+  "error": "HTTP 503: {\"detail\":\"generation service unavailable\"}",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 4,
+  "category": "simple",
+  "question": "How much will the company pay for protection and removal of a disabled motor car?",
+  "reference": "The reasonable cost of protection and removal to the nearest repairers and redelivery to the insured, not exceeding Rs. 500 for any one accident.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1
+   }
+  ],
+  "response": "The company will pay up to **Rs. 500** for the reasonable cost of protection and removal of a disabled motor car to the nearest repairer and its redelivery to the insured [ubl_motor p.1].",
+  "abstained": false,
+  "retrieved_contexts": [
+   "CWJBL_ INSURERS LIMIT E D 126-C, Jami Commercial, Street No. 14, Phase-VIl, DHA, Karachi, Pakistan. UAN: 111-845-111 Fax: (92-21) 35314504 www.ublinsurers.com, uilcomplain@ublinsurers.com Private Car Policy Whereas the insured by a proposal and declaration dated as stated in the schedule which shall be the basis of this contract and is deemed to be incorporated herein has applied to the Company for the insurance hereinafter contained and has paid or agreed to pay the premiun as consideration for such insurance in respect of accident loss or damage occurring during the Period of Insurance. Now this Policy Witnesseth: That subject to the Terms Exceptions and Conditions contained herein or endorsed or otherwise expressed hereon SECTION 1 - LOSS OR DAMAGE 4. The Company will indemnify the insured against loss of or damage to the Motor Car and / or its accessories whilst thereon by (a) accidental external means (b) _ fire external explosion self-ignition or lightning or frost (C) _ burglary, house-breaking or theft (d) malicious act (e) riot, strike (f) flood, hail, wind, hurricane, cyclone, tornado, or typhoon (g) earthquake volcanic eruption or other convulsion of nature and (h) whilst in transit by air, road rail inland waterway, lift or elevator. 2. The company shall not be liable to make any payment in respect of (a) consequential loss depreciation wear and tear mechanical or electrical break downs failures or breakage (b) damage to tyres and battery unless the Motor Car is damaged at the same time, in such cases the liability of the company is limited to 50 per cent of the cost of the replacement and (c) loss arising from theft or criminal misappropriations or criminal breach of trust by Insured's Driver or a Known person. 3. In the event of the Motor Car being disabled by reason of loss or damage covered under this policy the company will bear the reasonable cost of protection and removal to the nearest repairers and of redelivery to the insured but not exceeding in all Rs. 500 in respect of any one accident. 4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:- (a) _ the estimated cost of such repair does not exceed Rs. 500 (b) the company is furnished forthwith with a detailed estimate of the cost and (C) _ the insured shall give the company every assistance to see that such repair is necessary and the charge reasonable. SECTION fl - LIABILITY TO THIRD PARTIES 1. The Company will indemnify the Insured in the event of accident caused by or arising out of the usé of the Motor Car against all sums incliding claimant's cost and expenses which the Insured shall become legally liable to pay in respect of: (a) death of or bodily injury to any person but except so far as is necessary to meet the requirements of Section 95 of the Motor Vehicles Act, 1939, the Company shall not be liable where such death or injury arises out of and in the course of the employment of such person by the Insured. (b) damage to property other than property belonging to the Insured or held in trust by or in the custody or control of the Insured.” 2. The Company will pay all costs and expenses incurred with its written consent 3. In terms of and subject to the limitation of the indemnity which is granted by this section to the Insured the Company will indemnify any Driver who is driving the Motor Car on the insured’s order or with his permission provided that such Driver: (a) _ is not entitled to indemnity under any other Policy. (b) shall as though he were the insured observe, fulfil and-be subject to the terms exceptions and conditions: of this Policy in so far as they can apply. - be 4. In terms of and subject to the limitations of the indemnity which is granted by this Section in connectionawith the Motor Car the Company will indemnify the Insured whilst personally driving a private Motor Car (but not a Motor Cycle) not belonging to him and not hited to him under a hire purchase agreement. 5. _ Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and condition of this policy",
+   "in the name of the Insured for its own benefit any claim for indemnity or damages or otherwise and shall have full discretion in the conduct of any proceedings or in the settlement of any claim and the etn shall oNere all such information and assistance as the Company may require. 3. The Company may at its own option repair reinstate or replace the Motor Car or any part thereof and/or its accessories or may pay in cash the amount of the loss or damage and the liability of the Company shall not exceed the actual value of the parts damaged_or lost plus the reasonable cost of fitting and shall in no case exceed the Insured’s estimate of the value of the Motor Car (including accessories thereon) as specified in the Schedule or the value of the Motor Car (including accessories thereon) at thetime of the loss or damage whichever is the less. 4. The Insured shall take all reasonable steps to safeguard the Motor Car from loss or damage and to maintain it in efficient condition and the Company shall have at all times free and full access to examine the Motor Car or any part thereof or any driver or employee of the Insured. In the event of any accident or breakdown the Motor Car shall not be left unattended without proper ‘precautions being taken to prevent further damage or loss and if the Motor Car be driven before the necessary repairs are effected ery extennion of the damage or any further damage to the Motor Car shall be entirely at the Insured’s own risk. . 5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such event will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be cancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the insured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has been in force. 6. _ if at the time any claim arises under this Policy there is any other existing insurance covering the same loss damage or liability the Company shall not be liable to pay or contribute more than its rateable proportion of any loss damage compensation costs or expenses. Provided always that nothing in this condition shall impose on the Company any liability from which but for this conditions it would have been relieved under provision (a) of Section II-3 of this Policy. Eon ’ 7. If any difference arises as to the amount to be paid under this Policy (Liability being otherwise admitted) such difference shall be referred to the decision of an Arbitrator to be appointed in writing by the parties in difference or if they cannot agree upon a single Arbitrator to the decision of two Arbitrators one to be appointed in writing by each of the parties within one calendar. month’ after having been required in writing so to do by either of the parties or in case the Arbitrators do not agree of an of an Umpire appointed in writing by the Arbitrators before entering upon the reference. The Umpire shall sit with the Arbitrators and preside at their meetings and the making of an Award shall be a condition precedent to any right of action against the Company. 8. The due observance and fulfillment of the terms conditions and endorsements of this Policy in so \"far as they relate to anything to be done or complied with byatbeginsuiregd and the truth of the statements in the said proposal shall be conditions precedent to any liability of the Company to make any payment under this Policy.",
+   "to him under a hire purchase agreement. 5. _ Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and condition of this policy in so far as they can apply. x 6. The Company may at its own option (A) arrange for representation at any Inquest or Fatal Inquiry in respect of any death which may be the subject of indemnity under this Section and (B) undertake, the defence of proceedings in any Court of law in respect of any act or alleged offence causing or relating to any event which may be the subject of indemnity under this Section. SECTION Ill - MEDICAL EXPENCES ’ ' The Company will pay to the Insured the reasonable medical expenses not exceeding Rs. 700 in-respect of any one accident incurred in connection with any bodily injury by violent accident external and visible means sustained by the Insured or any occupant of the Motor Car as the direct and immediate result of an accident to the Motor Car. AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY Nothing in this Policy or any endorsement hereon shall affect the right of any person indemnified by this Policy or any other person to recover an amount under or by virtue of the provisions of the-Motor Vehicles Act 1939, Section 96. \" BUT the Insured shall repay to the Company all sums paid by the Company which the Company would not have been liable to pay but for the said provisions. ‘ ca a dad et Ra aE aaa ath ca incl el aie et ere a eee A TE",
+   "Benefits: Accidental Death: What It Covers? The Company shall compensate the Insured or his nominee (in case of death of the Insured) for any accidental Injury suffered by the Insured during the Period of Insurance whilst on a Trip, as per Table of Benefits appended below, but not exceeding the Sum Insured, for the following: I. Death of the Insured: If such an Injury results in his death within one year from the date of the accident. II. Permanent Disablement of the Insured: If such an Injury results in the permanent impairment of the Insured’s physical capabilities, provided such impairment occurs within one year of the accident. Table of Benefits: Benefits (expressed in percentage of Sum Insured): Contingency Per Cent of Accidental Death Sum Insured Payable 1. Accidental Death 100% 2. Loss of two limbs or both eyes or one Limb and one eye 100% 3. Loss of speech and hearing (both ears) 100% 4. Loss of speech 50% 3. Loss of arm above the elbow 50% 4. Loss of arm below the elbow 45% 5. Permanent total deafness (both ears) 50% 6. Permanent total deafness (one ear) 25% 7. Loss of one eye 50% 8. Loss of thumb 17.5% 9. Loss of index finger 7.5% 10. Loss of any other finger 5% 11. Loss of leg above knee 50% 12. Loss of leg below knee 35% 13.Loss of great toe 5% 14. Loss of any other toe 3% 15. Other permanent total disablement 5%",
+   "UBL INSURERS. L D IMI1T Ef MOTOR INSURANCE (PRIVATE CAR) LIMITATIONS AS TO USE Use only for social domestic and pleasure purposes and for insured’s business, The Policy does not cover use for hire or reward or for organized racing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for any purpose in connection with the Motor Trade. DRIVER: ANY OF THE FOLLOWING (a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE PURCHASE AGREEMENT. (b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED'S ORDER WITH HIS/HER PERMISSION. Provided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence. IMPORTANT NOTICE - I THE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE ANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH THE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY.” IMPORTANT NOTICE - Il The Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an additional premium paid. 1. Television Radio Tape Recorder Record Changer Air Conditioner Any other item, which is not supplied as standard accessory by manufacturers. PARON TRANSFER OF INTEREST This Policy is not transferable to any other person(s) unless the Company's written consent has been obtained. If the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor Vehicles Act, 1939. If the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do. MARKET VALUE CLAUSE ie It is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect of any such part shall be limited to: (i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held for repair or (ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer's works plus the reasonable cost of transport otherwise than by air to the country in which the vehicle is held for repair and any omg import duties &/or charges which may be compulsorily incurred and (b) the reasonable cost of fitting such parts. as ey It is further declared and agreed that if in the event of any claim for loss &/or damage, the insured’s estimate of value stated in the schedule hereto is less than the full market value (which includes such components as customs duty and sales tax), the liability of the Company for such loss or damage to the vehicle or parts thereof will be reduced in the same proportion which the insured’s estimate of value stated in the Schedule hereto bears to the market value at the time of loss. Nothing in this endorsement shall affect the allowance for depreciation of the vehicle or parts thereof as is normally made on used vehicles. Subject otherwise to the Terms, Exceptions, Conditions and Limitations of the Policy. DEPRECIATION CLAUSE (APPLICABLE ON ALL REPLACEMENTS) It is a condition of this i nsurance that in the event of claim, following rates of depreciation will be poled on all replacements. including glass and plastic items. The charge of depreciation is from year of manufacturing of vehicle and not the year of registration. Age of Vehicle Depreciation 0-6 Months 05% 7-12 Months 10% 13-24 Months 20% 25-36 Months 30% 37-48 Months 40% v 49-60 Months 50% Older than 60 Months | 60% SA A, AS ae IL"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.656
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.656
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.633
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 4,
+    "score": 0.633
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.618
+   }
+  ],
+  "request_id": "15fabf0e-a188-4178-95a7-4a10eaa424e6",
+  "latency_s": 0.874,
+  "attempts": 5,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 7,
+  "category": "complex",
+  "question": "If my tyres or battery are damaged, will the motor policy pay?",
+  "reference": "Not unless the car is damaged at the same time. In that case the company's liability is limited to 50 percent of the replacement cost.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1
+   }
+  ],
+  "response": "The policy will only cover tyres and battery if they are damaged **at the same time** as the motor car is damaged. In that case the company’s liability is limited to **50 % of the cost** of replacing the tyres or battery [ubl_motor p.2].",
+  "abstained": false,
+  "retrieved_contexts": [
+   "in the name of the Insured for its own benefit any claim for indemnity or damages or otherwise and shall have full discretion in the conduct of any proceedings or in the settlement of any claim and the etn shall oNere all such information and assistance as the Company may require. 3. The Company may at its own option repair reinstate or replace the Motor Car or any part thereof and/or its accessories or may pay in cash the amount of the loss or damage and the liability of the Company shall not exceed the actual value of the parts damaged_or lost plus the reasonable cost of fitting and shall in no case exceed the Insured’s estimate of the value of the Motor Car (including accessories thereon) as specified in the Schedule or the value of the Motor Car (including accessories thereon) at thetime of the loss or damage whichever is the less. 4. The Insured shall take all reasonable steps to safeguard the Motor Car from loss or damage and to maintain it in efficient condition and the Company shall have at all times free and full access to examine the Motor Car or any part thereof or any driver or employee of the Insured. In the event of any accident or breakdown the Motor Car shall not be left unattended without proper ‘precautions being taken to prevent further damage or loss and if the Motor Car be driven before the necessary repairs are effected ery extennion of the damage or any further damage to the Motor Car shall be entirely at the Insured’s own risk. . 5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such event will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be cancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the insured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has been in force. 6. _ if at the time any claim arises under this Policy there is any other existing insurance covering the same loss damage or liability the Company shall not be liable to pay or contribute more than its rateable proportion of any loss damage compensation costs or expenses. Provided always that nothing in this condition shall impose on the Company any liability from which but for this conditions it would have been relieved under provision (a) of Section II-3 of this Policy. Eon ’ 7. If any difference arises as to the amount to be paid under this Policy (Liability being otherwise admitted) such difference shall be referred to the decision of an Arbitrator to be appointed in writing by the parties in difference or if they cannot agree upon a single Arbitrator to the decision of two Arbitrators one to be appointed in writing by each of the parties within one calendar. month’ after having been required in writing so to do by either of the parties or in case the Arbitrators do not agree of an of an Umpire appointed in writing by the Arbitrators before entering upon the reference. The Umpire shall sit with the Arbitrators and preside at their meetings and the making of an Award shall be a condition precedent to any right of action against the Company. 8. The due observance and fulfillment of the terms conditions and endorsements of this Policy in so \"far as they relate to anything to be done or complied with byatbeginsuiregd and the truth of the statements in the said proposal shall be conditions precedent to any liability of the Company to make any payment under this Policy.",
+   "GENERAL EXCEPTIONS The Company shall not be liable under this Policy in respect of (1) any accident loss damage and / or liability caused sustained or incurred outside the Geographical Area (2) any claim arising out of any contractual liability (3) any accident loss ‘damage and / or liability caused sustained or incurred whilst any Motor Car in respect of or in connection with which Insurance is granted under this Policy is (a) being used otherwise than-in accordance with the Limitations as to Use or (b) being driven by any person other than a driver. (4) (a) any accidental loss‘or damage to any property whatsoever or any loss or expense whatsoever resulting or arising therefrom or any consequential loss. (b) any liability of whatsoever nature directly or indirectly caused by or contributed to by or. arising from ionising radiations or contamination by radio-activity from any nuclear fuel or from any nuclear waste from the combustion of nuclear fuel. For the purposes of this exception combustion shall include any self-sustaining process of nuclear fission. (5) any accidental loss damage or liability directly or indirectly caused by or contributed to by or arising from nuclear weapons material. (6) any accidental loss damage and/or liability caused sustained or incurred after any variation in termination of the Insured’s interest in the Motor Car. The company shall not be liable in respect of any accident loss damage and/or liability directly or indirectly proximately or remotely occasioned by contributed to by or traceable to or arising out of or in connection with war invasion the act of foreign enemies hostilities or warlike operations (whether before or after declaration of war) civil war, mutiny, civil commotion assuming the proportions of or amounting to a popular rising military rising rebellion revolution insurrection miiitary or usurped power or any act of any person acting on behalf of or in connection with any organisation with activities directed towards the overthrow by force of the Government de jure or de facto or to the influencing of it by terrorism or violence or by any direct or indirect consequences of any of the said occurrences and except under Section II-1 (a) of this Policy whilst the Insured or any person driving with the general knowledge and consent of the Insured is under the influence of intoxicating liquor or drugs and in the event of any claim hereunder the insured shall prove that the accident loss damage and/or liability arose independently of and was connected with or occasioned by or contributed to by or traceable to any of the said occurrence of any consequence thereof and in. default of such proof the Company shall not be liable to make any payment in respect of such a claim. CONDITIONS This Policy and the Schedule shall be read together and any word or expression to which a specific meaning has been attached in any part of this Policy or of the Schedule shall be the same meaning wherever it may appear. . 1. Notice shall be given in writing to the Company immediately-upon the occurrence of any accident or loss or damage and in the event of any claim and thereafter the Insured shall give all such information and assistance as the Company shall require. Every letter claim writ summons and/or process shall be forwarded to the Company immediately on receipt by the Insured. Notice shall also be given in writing to the Company immediately the insured shall have knowledge of any impending prosecution. Inquest or Fatal Inquiry in respect of any occurrence which may give rise to a claim under this Policy. In case of theft or other criminal act which may be the subject of a claim under this Policy the Insured shall give immediate notice to the Police and co-operate with the Company in securing the conviction of the offender. 2. No admission offer promise payment or indemnity shall be made or given by-or on behalf of the Insured without the written consent of the Company which shall be entitled if it so desires to take over and conduct in the name of the Insured the defence or settlement of any claim or to prosecute in the name of the Insured for its own benefit any claim for indemnity or damages or otherwise and shall have full discretion in the conduct of any proceedings or in the settlement of any claim and the etn shall oNere all such information and assistance as the Company may require. 3. The Company may at its own option repair reinstate or replace the Motor Car or any part thereof and/or its accessories or may pay in",
+   "CWJBL_ INSURERS LIMIT E D 126-C, Jami Commercial, Street No. 14, Phase-VIl, DHA, Karachi, Pakistan. UAN: 111-845-111 Fax: (92-21) 35314504 www.ublinsurers.com, uilcomplain@ublinsurers.com Private Car Policy Whereas the insured by a proposal and declaration dated as stated in the schedule which shall be the basis of this contract and is deemed to be incorporated herein has applied to the Company for the insurance hereinafter contained and has paid or agreed to pay the premiun as consideration for such insurance in respect of accident loss or damage occurring during the Period of Insurance. Now this Policy Witnesseth: That subject to the Terms Exceptions and Conditions contained herein or endorsed or otherwise expressed hereon SECTION 1 - LOSS OR DAMAGE 4. The Company will indemnify the insured against loss of or damage to the Motor Car and / or its accessories whilst thereon by (a) accidental external means (b) _ fire external explosion self-ignition or lightning or frost (C) _ burglary, house-breaking or theft (d) malicious act (e) riot, strike (f) flood, hail, wind, hurricane, cyclone, tornado, or typhoon (g) earthquake volcanic eruption or other convulsion of nature and (h) whilst in transit by air, road rail inland waterway, lift or elevator. 2. The company shall not be liable to make any payment in respect of (a) consequential loss depreciation wear and tear mechanical or electrical break downs failures or breakage (b) damage to tyres and battery unless the Motor Car is damaged at the same time, in such cases the liability of the company is limited to 50 per cent of the cost of the replacement and (c) loss arising from theft or criminal misappropriations or criminal breach of trust by Insured's Driver or a Known person. 3. In the event of the Motor Car being disabled by reason of loss or damage covered under this policy the company will bear the reasonable cost of protection and removal to the nearest repairers and of redelivery to the insured but not exceeding in all Rs. 500 in respect of any one accident. 4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:- (a) _ the estimated cost of such repair does not exceed Rs. 500 (b) the company is furnished forthwith with a detailed estimate of the cost and (C) _ the insured shall give the company every assistance to see that such repair is necessary and the charge reasonable. SECTION fl - LIABILITY TO THIRD PARTIES 1. The Company will indemnify the Insured in the event of accident caused by or arising out of the usé of the Motor Car against all sums incliding claimant's cost and expenses which the Insured shall become legally liable to pay in respect of: (a) death of or bodily injury to any person but except so far as is necessary to meet the requirements of Section 95 of the Motor Vehicles Act, 1939, the Company shall not be liable where such death or injury arises out of and in the course of the employment of such person by the Insured. (b) damage to property other than property belonging to the Insured or held in trust by or in the custody or control of the Insured.” 2. The Company will pay all costs and expenses incurred with its written consent 3. In terms of and subject to the limitation of the indemnity which is granted by this section to the Insured the Company will indemnify any Driver who is driving the Motor Car on the insured’s order or with his permission provided that such Driver: (a) _ is not entitled to indemnity under any other Policy. (b) shall as though he were the insured observe, fulfil and-be subject to the terms exceptions and conditions: of this Policy in so far as they can apply. - be 4. In terms of and subject to the limitations of the indemnity which is granted by this Section in connectionawith the Motor Car the Company will indemnify the Insured whilst personally driving a private Motor Car (but not a Motor Cycle) not belonging to him and not hited to him under a hire purchase agreement. 5. _ Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and condition of this policy",
+   "to him under a hire purchase agreement. 5. _ Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and condition of this policy in so far as they can apply. x 6. The Company may at its own option (A) arrange for representation at any Inquest or Fatal Inquiry in respect of any death which may be the subject of indemnity under this Section and (B) undertake, the defence of proceedings in any Court of law in respect of any act or alleged offence causing or relating to any event which may be the subject of indemnity under this Section. SECTION Ill - MEDICAL EXPENCES ’ ' The Company will pay to the Insured the reasonable medical expenses not exceeding Rs. 700 in-respect of any one accident incurred in connection with any bodily injury by violent accident external and visible means sustained by the Insured or any occupant of the Motor Car as the direct and immediate result of an accident to the Motor Car. AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY Nothing in this Policy or any endorsement hereon shall affect the right of any person indemnified by this Policy or any other person to recover an amount under or by virtue of the provisions of the-Motor Vehicles Act 1939, Section 96. \" BUT the Insured shall repay to the Company all sums paid by the Company which the Company would not have been liable to pay but for the said provisions. ‘ ca a dad et Ra aE aaa ath ca incl el aie et ere a eee A TE",
+   "UBL INSURERS. L D IMI1T Ef MOTOR INSURANCE (PRIVATE CAR) LIMITATIONS AS TO USE Use only for social domestic and pleasure purposes and for insured’s business, The Policy does not cover use for hire or reward or for organized racing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for any purpose in connection with the Motor Trade. DRIVER: ANY OF THE FOLLOWING (a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE PURCHASE AGREEMENT. (b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED'S ORDER WITH HIS/HER PERMISSION. Provided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence. IMPORTANT NOTICE - I THE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE ANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH THE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY.” IMPORTANT NOTICE - Il The Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an additional premium paid. 1. Television Radio Tape Recorder Record Changer Air Conditioner Any other item, which is not supplied as standard accessory by manufacturers. PARON TRANSFER OF INTEREST This Policy is not transferable to any other person(s) unless the Company's written consent has been obtained. If the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor Vehicles Act, 1939. If the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do. MARKET VALUE CLAUSE ie It is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect of any such part shall be limited to: (i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held for repair or (ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer's works plus the reasonable cost of transport otherwise than by air to the country in which the vehicle is held for repair and any omg import duties &/or charges which may be compulsorily incurred and (b) the reasonable cost of fitting such parts. as ey It is further declared and agreed that if in the event of any claim for loss &/or damage, the insured’s estimate of value stated in the schedule hereto is less than the full market value (which includes such components as customs duty and sales tax), the liability of the Company for such loss or damage to the vehicle or parts thereof will be reduced in the same proportion which the insured’s estimate of value stated in the Schedule hereto bears to the market value at the time of loss. Nothing in this endorsement shall affect the allowance for depreciation of the vehicle or parts thereof as is normally made on used vehicles. Subject otherwise to the Terms, Exceptions, Conditions and Limitations of the Policy. DEPRECIATION CLAUSE (APPLICABLE ON ALL REPLACEMENTS) It is a condition of this i nsurance that in the event of claim, following rates of depreciation will be poled on all replacements. including glass and plastic items. The charge of depreciation is from year of manufacturing of vehicle and not the year of registration. Age of Vehicle Depreciation 0-6 Months 05% 7-12 Months 10% 13-24 Months 20% 25-36 Months 30% 37-48 Months 40% v 49-60 Months 50% Older than 60 Months | 60% SA A, AS ae IL"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.714
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.707
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.706
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.678
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.669
+   }
+  ],
+  "request_id": "eb853653-83db-4690-ba0e-051c840f6cbc",
+  "latency_s": 0.818,
+  "attempts": 2,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 10,
+  "category": "complex",
+  "question": "What must I do if my car is stolen?",
+  "reference": "Give immediate written notice to the company, give immediate notice to the Police, and co-operate with the company in securing the conviction of the offender.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 2
+   }
+  ],
+  "response": "Mere paas available policy documents mein is sawal ka jawab nahi hai.",
+  "abstained": true,
+  "retrieved_contexts": [
+   "4. Loss of Documents (CNIC and Driving License): (xvii) Police Report obtained within 24 hours of becoming aware of the theft (xviii) Bills/ receipts of expenses incurred in obtaining fresh or duplicate passport 5. Flight Cancellation & Delayed Departure: (i) Original bills/ invoices of reasonable additional expenses incurred and/ or proof of cancellation charges levied by the carriers (ii) receipts or proof against meal and transport expenses 6. Accidental Damage to Laptop: (i) For other claims, you need a duly filled in claim form (ii) Police Report obtained within 24 hours of becoming aware of the theft (iii) ID proof of laptop purchaser Please note that submission of above mentioned documents or any other documents shall not mean entitlement to a clam. ESTIC AIR TRAV",
+   " Benefits will not be provided for any loss resulting (in whole or in part) from: 1. Wear and tear or gradual deterioration; 2. Insects or vermin; 3. Confiscation or expropriation by order of any government or public authority 4. Seizure of destruction under quarantine or custom regulation; 5. Radioactive contamination; 6. Mysterious disappearance; 7. Breakage of brittle or fragile articles, cameras, musical instruments, radios and similar property Loss of Personal Document CNIC and/or Driving License (Forcibly Snatch): What It Covers? The Company shall compensate the insured for the loss of mentioned personal documents forcibly snatch whilst on a Trip during the policy period but not exceeding the PKR 1,000/- Exclusions – Loss Of Personal Document CNIC and/ or Driving License (Forcibly Snatch): What It Does Not Cover? The Company shall not be liable to make any payment under this benefit in connection with or in respect of any expenses whatsoever incurred by the insured for the following: 1. Loss of personal documents due to delay or confiscation or detention by the customs, police or public authorities; 2. Loss of personal documents due to it being left unattended or forgotten by the insured in a public place or public transport, hotel or apartment; Any exclusion mentioned in the ‘General Exclusions’ section of this policy Loss of Laptop (Forcibly Snatch Only): What It Cover? If the insured Product suffers against the stated during the Period of Cover, the company shall compensate the insured against the stated but not exceeding the sum covered mentioned in the attached in policy schedule of benefits for this specific cover and subject to the applicable deductible excess in respect of this benefit",
+   "GENERAL EXCEPTIONS The Company shall not be liable under this Policy in respect of (1) any accident loss damage and / or liability caused sustained or incurred outside the Geographical Area (2) any claim arising out of any contractual liability (3) any accident loss ‘damage and / or liability caused sustained or incurred whilst any Motor Car in respect of or in connection with which Insurance is granted under this Policy is (a) being used otherwise than-in accordance with the Limitations as to Use or (b) being driven by any person other than a driver. (4) (a) any accidental loss‘or damage to any property whatsoever or any loss or expense whatsoever resulting or arising therefrom or any consequential loss. (b) any liability of whatsoever nature directly or indirectly caused by or contributed to by or. arising from ionising radiations or contamination by radio-activity from any nuclear fuel or from any nuclear waste from the combustion of nuclear fuel. For the purposes of this exception combustion shall include any self-sustaining process of nuclear fission. (5) any accidental loss damage or liability directly or indirectly caused by or contributed to by or arising from nuclear weapons material. (6) any accidental loss damage and/or liability caused sustained or incurred after any variation in termination of the Insured’s interest in the Motor Car. The company shall not be liable in respect of any accident loss damage and/or liability directly or indirectly proximately or remotely occasioned by contributed to by or traceable to or arising out of or in connection with war invasion the act of foreign enemies hostilities or warlike operations (whether before or after declaration of war) civil war, mutiny, civil commotion assuming the proportions of or amounting to a popular rising military rising rebellion revolution insurrection miiitary or usurped power or any act of any person acting on behalf of or in connection with any organisation with activities directed towards the overthrow by force of the Government de jure or de facto or to the influencing of it by terrorism or violence or by any direct or indirect consequences of any of the said occurrences and except under Section II-1 (a) of this Policy whilst the Insured or any person driving with the general knowledge and consent of the Insured is under the influence of intoxicating liquor or drugs and in the event of any claim hereunder the insured shall prove that the accident loss damage and/or liability arose independently of and was connected with or occasioned by or contributed to by or traceable to any of the said occurrence of any consequence thereof and in. default of such proof the Company shall not be liable to make any payment in respect of such a claim. CONDITIONS This Policy and the Schedule shall be read together and any word or expression to which a specific meaning has been attached in any part of this Policy or of the Schedule shall be the same meaning wherever it may appear. . 1. Notice shall be given in writing to the Company immediately-upon the occurrence of any accident or loss or damage and in the event of any claim and thereafter the Insured shall give all such information and assistance as the Company shall require. Every letter claim writ summons and/or process shall be forwarded to the Company immediately on receipt by the Insured. Notice shall also be given in writing to the Company immediately the insured shall have knowledge of any impending prosecution. Inquest or Fatal Inquiry in respect of any occurrence which may give rise to a claim under this Policy. In case of theft or other criminal act which may be the subject of a claim under this Policy the Insured shall give immediate notice to the Police and co-operate with the Company in securing the conviction of the offender. 2. No admission offer promise payment or indemnity shall be made or given by-or on behalf of the Insured without the written consent of the Company which shall be entitled if it so desires to take over and conduct in the name of the Insured the defence or settlement of any claim or to prosecute in the name of the Insured for its own benefit any claim for indemnity or damages or otherwise and shall have full discretion in the conduct of any proceedings or in the settlement of any claim and the etn shall oNere all such information and assistance as the Company may require. 3. The Company may at its own option repair reinstate or replace the Motor Car or any part thereof and/or its accessories or may pay in",
+   "BURGLARY AND HOUSE BREAKING ENDORSEMENT Attached to and forming part of Policy No. If at any time during the Period of Insurance stated in the Schedule hereto or during any further Period for which the Company may accept payment for the renewal of this Policy. ii) The property insured or any part thereof described and included in the Schedule hereto whilst contained in the Premises described in the said Schedule shall be lost, by theft consequent upon actual forcible and violent entry upon the said premises or committed by any person or persons (other than employees) feloniously concealed thereon, or There shall arise any damage to the said Property insured or to the Premises, falling to be borne by the insured, due to any such theft as aforesaid or any attempt thereat, The Company will pay or make good to the insured; Loss or damage to the extent of the market value-at time of the loss (not including profit of any kind) and/ or , The net cost of repairing such damage but not exceeding in respect of any one item specified in the Schedule the Sum Insured thereon nor in respect of damage to the Premises five percent of the Total Sum Insured nor in the whole during any one period of insurance such Total Sum Insured. Provided always that this Policy shall not extend to nor cover:- Loss or damage due to any such theft as aforesaid or to any attempt threat by any of the insured’s family, business staff or domestic servants, or any person lawfully on:the Premises. Loss destruction or damage directly or indirectly proximately or remotely occasioned by, contributed to by or traceable to or arising out of orin connection with Hurricane, Volcanic Eruption, Earthquake other convulsion of nature, invasion, Act of Foreign Enemies, Hostilities or Warlike Operations (whether before or after declaration of War) Civil War, Strike,Riot, Civil Commotion, Mutiny, Rebellion Military or Usurped Power or by any direct or indirect consequences of any of the said occurrences and in the event of any claim hereunder that the Insured shall prove the accident loss damage and/or liability arose independently of and was in no way connected with or occasion by or contributed to by/or traceable to any of the said occurrences or any consequence thereof and in default of such proof the Company shall not be liable to make any payment in respect of such a claim. Loss or damage to medals, coins, curiosities, sculptures, manuscripts, rare books, plans, patterns, models, moulds, designs, deeds, bonds, bills of exchange, promissory notes, money, securities for money, stamps, documents of title or business books unless specifically included in the Schedule. Loss or damage arising whilst the Premises are unoccupied for a period exceeding 30: consecutive days or are occupied otherwise than as stated in the Schedule, unless the written consent of the Company shall have previously been obtained and any additional premium required by the Company has been paid. Provided also that the Premises mentioned in the Schedule shall not include any yard, garden, out building or other appurtenances unless specifically included in the Schredule hereto. Authorised Insurer",
+   "in the name of the Insured for its own benefit any claim for indemnity or damages or otherwise and shall have full discretion in the conduct of any proceedings or in the settlement of any claim and the etn shall oNere all such information and assistance as the Company may require. 3. The Company may at its own option repair reinstate or replace the Motor Car or any part thereof and/or its accessories or may pay in cash the amount of the loss or damage and the liability of the Company shall not exceed the actual value of the parts damaged_or lost plus the reasonable cost of fitting and shall in no case exceed the Insured’s estimate of the value of the Motor Car (including accessories thereon) as specified in the Schedule or the value of the Motor Car (including accessories thereon) at thetime of the loss or damage whichever is the less. 4. The Insured shall take all reasonable steps to safeguard the Motor Car from loss or damage and to maintain it in efficient condition and the Company shall have at all times free and full access to examine the Motor Car or any part thereof or any driver or employee of the Insured. In the event of any accident or breakdown the Motor Car shall not be left unattended without proper ‘precautions being taken to prevent further damage or loss and if the Motor Car be driven before the necessary repairs are effected ery extennion of the damage or any further damage to the Motor Car shall be entirely at the Insured’s own risk. . 5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such event will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be cancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the insured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has been in force. 6. _ if at the time any claim arises under this Policy there is any other existing insurance covering the same loss damage or liability the Company shall not be liable to pay or contribute more than its rateable proportion of any loss damage compensation costs or expenses. Provided always that nothing in this condition shall impose on the Company any liability from which but for this conditions it would have been relieved under provision (a) of Section II-3 of this Policy. Eon ’ 7. If any difference arises as to the amount to be paid under this Policy (Liability being otherwise admitted) such difference shall be referred to the decision of an Arbitrator to be appointed in writing by the parties in difference or if they cannot agree upon a single Arbitrator to the decision of two Arbitrators one to be appointed in writing by each of the parties within one calendar. month’ after having been required in writing so to do by either of the parties or in case the Arbitrators do not agree of an of an Umpire appointed in writing by the Arbitrators before entering upon the reference. The Umpire shall sit with the Arbitrators and preside at their meetings and the making of an Award shall be a condition precedent to any right of action against the Company. 8. The due observance and fulfillment of the terms conditions and endorsements of this Policy in so \"far as they relate to anything to be done or complied with byatbeginsuiregd and the truth of the statements in the said proposal shall be conditions precedent to any liability of the Company to make any payment under this Policy."
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 15,
+    "score": 0.624
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 9,
+    "score": 0.618
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.583
+   },
+   {
+    "doc_id": "ubl_home",
+    "page": 12,
+    "score": 0.572
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.569
+   }
+  ],
+  "request_id": "ca8176ab-a63b-4f0b-b4df-b5ed7ba10a79",
+  "latency_s": 0.083,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 13,
+  "category": "exclusions",
+  "question": "Is using my insured car for hire or reward covered?",
+  "reference": "No. The policy does not cover use for hire or reward, racing, speed testing, carriage of goods in connection with trade (other than samples), or the motor trade.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3
+   }
+  ],
+  "response": "No. The policy explicitly excludes use of the insured vehicle for hire or reward. The coverage is limited to social, domestic, pleasure purposes and the insured’s own business use, and it states that “the Policy does not cover use for hire or reward”【ubl_motor p.3】.",
+  "abstained": false,
+  "retrieved_contexts": [
+   "UBL INSURERS. L D IMI1T Ef MOTOR INSURANCE (PRIVATE CAR) LIMITATIONS AS TO USE Use only for social domestic and pleasure purposes and for insured’s business, The Policy does not cover use for hire or reward or for organized racing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for any purpose in connection with the Motor Trade. DRIVER: ANY OF THE FOLLOWING (a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE PURCHASE AGREEMENT. (b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED'S ORDER WITH HIS/HER PERMISSION. Provided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence. IMPORTANT NOTICE - I THE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE ANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH THE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY.” IMPORTANT NOTICE - Il The Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an additional premium paid. 1. Television Radio Tape Recorder Record Changer Air Conditioner Any other item, which is not supplied as standard accessory by manufacturers. PARON TRANSFER OF INTEREST This Policy is not transferable to any other person(s) unless the Company's written consent has been obtained. If the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor Vehicles Act, 1939. If the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do. MARKET VALUE CLAUSE ie It is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect of any such part shall be limited to: (i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held for repair or (ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer's works plus the reasonable cost of transport otherwise than by air to the country in which the vehicle is held for repair and any omg import duties &/or charges which may be compulsorily incurred and (b) the reasonable cost of fitting such parts. as ey It is further declared and agreed that if in the event of any claim for loss &/or damage, the insured’s estimate of value stated in the schedule hereto is less than the full market value (which includes such components as customs duty and sales tax), the liability of the Company for such loss or damage to the vehicle or parts thereof will be reduced in the same proportion which the insured’s estimate of value stated in the Schedule hereto bears to the market value at the time of loss. Nothing in this endorsement shall affect the allowance for depreciation of the vehicle or parts thereof as is normally made on used vehicles. Subject otherwise to the Terms, Exceptions, Conditions and Limitations of the Policy. DEPRECIATION CLAUSE (APPLICABLE ON ALL REPLACEMENTS) It is a condition of this i nsurance that in the event of claim, following rates of depreciation will be poled on all replacements. including glass and plastic items. The charge of depreciation is from year of manufacturing of vehicle and not the year of registration. Age of Vehicle Depreciation 0-6 Months 05% 7-12 Months 10% 13-24 Months 20% 25-36 Months 30% 37-48 Months 40% v 49-60 Months 50% Older than 60 Months | 60% SA A, AS ae IL",
+   "to him under a hire purchase agreement. 5. _ Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and condition of this policy in so far as they can apply. x 6. The Company may at its own option (A) arrange for representation at any Inquest or Fatal Inquiry in respect of any death which may be the subject of indemnity under this Section and (B) undertake, the defence of proceedings in any Court of law in respect of any act or alleged offence causing or relating to any event which may be the subject of indemnity under this Section. SECTION Ill - MEDICAL EXPENCES ’ ' The Company will pay to the Insured the reasonable medical expenses not exceeding Rs. 700 in-respect of any one accident incurred in connection with any bodily injury by violent accident external and visible means sustained by the Insured or any occupant of the Motor Car as the direct and immediate result of an accident to the Motor Car. AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY Nothing in this Policy or any endorsement hereon shall affect the right of any person indemnified by this Policy or any other person to recover an amount under or by virtue of the provisions of the-Motor Vehicles Act 1939, Section 96. \" BUT the Insured shall repay to the Company all sums paid by the Company which the Company would not have been liable to pay but for the said provisions. ‘ ca a dad et Ra aE aaa ath ca incl el aie et ere a eee A TE",
+   "1.3 Unless expressly included in a specific Plan and subject to payment of the relevant surcharge Premium, the consequences of the following are excluded from the guarantee object of this contract: a) Engaging in the following sports: motor racing or motorcycle racing in any of its modes, big game hunting, underwater diving using artificial lung, navigation in international waters in craft not intended for the public transport of passengers, horse riding, climbing, pot holing, boxing, wrestling in any of its modes, martial arts, parachuting, hot air ballooning, free falling, gliding and, in general, any sport or recreational activity that is notoriously dangerous. b) Participation in competitions or tournaments organised by sporting federations or similar organisations. c) The use, as a passenger or crew, of means of air navigation not authorised for the public transport of travellers, as well as helicopters. d) Accidents due to a physical or manual risk activity (paid or not) such as: driving of vehicles, use of machinery, loading and unloading, work in heights/levelling or confined locations, assembly of machinery, undertaking work on floating or underwater/sub-aquatic platforms, mines or quarries, use of chemical substances, laboratories of any kind, and any other dangerous activities. 21) Emergency Medical Evacuation In the event of an accident or sudden illness, that is not pre-existing and which is acute, the Company will take charge of transferring the Insured to a properly equipped health centre or repatriating to his/her usual country of residence. The Assistance Company’s medical team will maintain the telephone contacts necessary with the doctors attending to the Insured and will decide which health centre the Insured is transferred to or whether repatriation is necessary, depending on the situation or gravity of the state the latter is in. Assistance Company will arrange the evacuation, using the means it deems suitable, based on the medical evaluation of the seriousness of the Insured’s condition. These means may include air ambulance, surface ambulance, regular airplane, railroad or other appropriate means. All decisions relating to the means of transportation and final destination will be made by the Assistance Company. Approval and arrangements shall be taken from the Assistance Company. In case any transportation or arrangement is made without obtaining prior approval from the Assistance Company, fees shall be paid by the Insured. This cover is subject to the limit provided by the referred plan. 22) 24 Hour Personal Accident Insurance: 1) In case of an accident resulting into any or all of the following (a) Accidental Death (b) Permanent Disablement",
+   "in the name of the Insured for its own benefit any claim for indemnity or damages or otherwise and shall have full discretion in the conduct of any proceedings or in the settlement of any claim and the etn shall oNere all such information and assistance as the Company may require. 3. The Company may at its own option repair reinstate or replace the Motor Car or any part thereof and/or its accessories or may pay in cash the amount of the loss or damage and the liability of the Company shall not exceed the actual value of the parts damaged_or lost plus the reasonable cost of fitting and shall in no case exceed the Insured’s estimate of the value of the Motor Car (including accessories thereon) as specified in the Schedule or the value of the Motor Car (including accessories thereon) at thetime of the loss or damage whichever is the less. 4. The Insured shall take all reasonable steps to safeguard the Motor Car from loss or damage and to maintain it in efficient condition and the Company shall have at all times free and full access to examine the Motor Car or any part thereof or any driver or employee of the Insured. In the event of any accident or breakdown the Motor Car shall not be left unattended without proper ‘precautions being taken to prevent further damage or loss and if the Motor Car be driven before the necessary repairs are effected ery extennion of the damage or any further damage to the Motor Car shall be entirely at the Insured’s own risk. . 5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such event will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be cancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the insured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has been in force. 6. _ if at the time any claim arises under this Policy there is any other existing insurance covering the same loss damage or liability the Company shall not be liable to pay or contribute more than its rateable proportion of any loss damage compensation costs or expenses. Provided always that nothing in this condition shall impose on the Company any liability from which but for this conditions it would have been relieved under provision (a) of Section II-3 of this Policy. Eon ’ 7. If any difference arises as to the amount to be paid under this Policy (Liability being otherwise admitted) such difference shall be referred to the decision of an Arbitrator to be appointed in writing by the parties in difference or if they cannot agree upon a single Arbitrator to the decision of two Arbitrators one to be appointed in writing by each of the parties within one calendar. month’ after having been required in writing so to do by either of the parties or in case the Arbitrators do not agree of an of an Umpire appointed in writing by the Arbitrators before entering upon the reference. The Umpire shall sit with the Arbitrators and preside at their meetings and the making of an Award shall be a condition precedent to any right of action against the Company. 8. The due observance and fulfillment of the terms conditions and endorsements of this Policy in so \"far as they relate to anything to be done or complied with byatbeginsuiregd and the truth of the statements in the said proposal shall be conditions precedent to any liability of the Company to make any payment under this Policy.",
+   "g) Those derived from radioactive nuclear energy h) Those caused when the Insured takes part in bets, challenges or brawls, save in the case of legitimate defence or necessity i) Illness or injuries existing prior to the claim, unless expressly included in the Private or Special Conditions and subject to payment of the relevant surcharge premium j) Those that occur as a result of the participation by the Insured in competitions, sports, and preparatory or training tests k) Engaging in the following sports: motor racing or motorcycle racing in any of its modes, big game hunting outside European territory, underwater diving using artificial lung, navigation in international waters in craft not intended for the public transport of passengers, horse riding, climbing, pot holing, boxing, wrestling in any of its modes, martial arts, parachuting, hot air ballooning, free falling, gliding and, in general, any sport or recreational activity that is notoriously dangerous. l) Participation in competitions or tournaments organized by sporting federations or similar organizations m) Skiing and/or similar sports, unless coverage for it has been expressly agreed n) The use, as a passenger or crew, of means of air navigation not authorized for the public transport of travelers, as well as helicopters o) The accidents deemed legally to be work or labour accidents, consequence of a risk inherent to the work performed by the Insured 3. In addition to the previous exclusions, the following benefits are not covered by this insurance: a) The services arranged by the Insured on his/her own behalf, without prior communication or without the consent of the Company, except in the case of urgent necessity. In that event, the Insured must furnish the Company with the vouchers and original copies of the invoices. b) Your claim arises directly or indirectly from any journey for the purposes of obtaining any form of treatment overseas or any elective treatment that you choose to undertake. b) Illnesses or injuries arising from chronic ailments or from those that existed prior to the inception date of the policy. c) Death as a result of suicide and the injuries or after-effects brought about by attempted suicide. d) Those derived from illnesses or pathological states caused by the voluntary consumption of alcohol, drugs, toxic substances, narcotics or medicines acquired without medical prescription, as well as any kind of mental illness or mental imbalance. e) Those derived from renunciation of or delay, on the part of the Insured or persons responsible for him/her, in the transfer proposed by the Company and agreed by its medical service. f) Rehabilitation treatments. g) Prostheses, orthopaedic material or orthesis and osteosynthesis material, as well asspectacles."
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.706
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.66
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 12,
+    "score": 0.657
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.653
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 20,
+    "score": 0.65
+   }
+  ],
+  "request_id": "a1fbc76c-5988-4393-8a3d-08437e79efb1",
+  "latency_s": 2.382,
+  "attempts": 2,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 16,
+  "category": "unanswerable",
+  "question": "What is the annual premium for a private car policy?",
+  "reference": null,
+  "sources": [],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 19,
+  "category": "simple",
+  "question": "What does the aircraft damage endorsement cover?",
+  "reference": "Loss or damage to the insured property directly caused by aircraft and other aerial devices and/or articles dropped from them, treated as loss by fire.",
+  "sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 3
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 22,
+  "category": "complex",
+  "question": "Does home insurance cover theft? What conditions apply?",
+  "reference": "Theft is covered under the Burglary and House Breaking Endorsement only if it follows actual forcible and violent entry, or is committed by a person (other than an employee) feloniously concealed on the premises. Theft by the insured's family, business staff, domestic servants or any person lawfully on the premises is excluded, as is loss while the premises are unoccupied for more than 30 consecutive days without the company's written consent. Damage to the premises is limited to five percent of the total sum insured.",
+  "sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 12
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 25,
+  "category": "complex",
+  "question": "Is rain damage to my building covered?",
+  "reference": "Only if the building is first damaged by hail, snow, wind, hurricane, cyclone, tornado or typhoon so as to admit rain water to the interior. The Rs. 25,000 deductible applies.",
+  "sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 14
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 29,
+  "category": "simple",
+  "question": "What is the maximum duration of a covered trip under the domestic air travel policy?",
+  "reference": "The maximum duration of any one covered trip must not exceed 7 days. A covered trip is a trip outside the insured's usual city of residence, from leaving home until first returning home.",
+  "sources": [
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 1
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 32,
+  "category": "unanswerable",
+  "question": "What is the sum insured for accidental medical expenses under the domestic air travel policy?",
+  "reference": null,
+  "sources": [],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 34,
+  "category": "simple",
+  "question": "Does international travel insurance cover medical emergencies?",
+  "reference": "Yes. It meets the usual, customary, necessary and reasonable costs of hospitalization, surgery, medical fees and pharmaceutical products for illness or injury outside the usual country of residence, subject to the plan limit and deductible. It also provides emergency dental assistance abroad and covers emergency medical evacuation and repatriation for sudden illness or accident that is not pre-existing.",
+  "sources": [
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 2
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 3
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 7
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 12
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 37,
+  "category": "irrelevant",
+  "question": "What is the weather in Lahore tomorrow?",
+  "reference": null,
+  "sources": [],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 40,
+  "category": "irrelevant",
+  "question": "What is the capital of France?",
+  "reference": null,
+  "sources": [],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 43,
+  "category": "cross_doc",
+  "question": "Is terrorism covered under the home, domestic travel and international travel policies?",
+  "reference": "No. All three exclude losses caused by terrorism: the home Terrorism Exclusion Clause, the domestic travel general exclusions, and the international travel general exclusions.",
+  "sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 4
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 12
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 19
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 46,
+  "category": "cross_doc",
+  "question": "How do the domestic and international travel policies treat pre-existing medical conditions?",
+  "reference": "Both exclude them. Domestic excludes claims related to illness or defects that existed before the trip and any pre-existing condition. International defines pre-existing conditions broadly, including anything treated, investigated or medicated before the policy, and excludes illness or injury existing before the inception date.",
+  "sources": [
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 5
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 11
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 1
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 20
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ },
+ {
+  "id": 49,
+  "category": "cross_doc",
+  "question": "Is earthquake damage covered under the motor, home and international travel policies?",
+  "reference": "Motor covers earthquake, volcanic eruption or other convulsion of nature under Section 1(g). Home covers earthquake only through an endorsement for additional premium, with a Rs. 15,000 deductible. International travel excludes extraordinary natural phenomena such as earthquakes.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1
+   },
+   {
+    "doc_id": "ubl_home",
+    "page": 13
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 19
+   }
+  ],
+  "response": "",
+  "abstained": false,
+  "retrieved_contexts": [],
+  "pred_sources": [],
+  "request_id": null,
+  "latency_s": null,
+  "attempts": 5,
+  "status": null,
+  "error": "ConnectError: [WinError 10061] No connection could be made because the target machine actively refused it",
+  "config": {
+   "collection": "c1024_o10",
+   "top_k": 5
+  }
+ }
+]

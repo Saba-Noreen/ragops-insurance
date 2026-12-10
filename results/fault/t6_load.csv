@@ -1,0 +1,61 @@
+t_sec,status,latency_s,abstained,note
+0.8,200,0.907,False,
+1.8,200,0.765,False,
+2.8,200,0.731,False,
+3.8,200,0.75,False,
+4.8,200,0.859,False,
+5.8,200,0.616,False,
+6.8,200,0.839,False,
+7.8,200,0.566,False,
+8.8,200,0.932,False,
+9.8,200,0.861,False,
+10.8,200,0.914,False,
+11.8,200,0.793,False,
+12.8,200,0.693,False,
+13.8,200,1.095,False,
+14.9,200,0.844,False,
+15.9,200,0.993,False,
+16.9,200,0.94,False,
+17.9,200,1.009,False,
+18.9,200,0.847,False,
+19.9,200,0.908,False,
+20.9,200,1.067,False,
+22.0,200,0.842,False,
+23.0,200,0.772,False,
+24.0,200,1.065,False,
+25.0,200,0.786,False,
+26.0,200,0.79,False,
+27.0,200,0.633,False,
+28.0,200,0.807,False,
+29.0,200,0.828,False,
+30.0,200,0.76,False,
+31.0,200,0.833,False,
+32.0,200,0.812,False,
+33.0,200,0.871,False,
+34.0,200,0.813,False,
+35.0,200,0.756,False,
+36.0,200,0.567,False,
+37.0,200,1.468,False,
+38.5,200,0.84,False,
+39.5,200,0.913,False,
+40.5,200,0.945,False,
+41.5,200,0.66,False,
+42.5,200,3.214,False,
+45.7,200,5.186,False,
+51.0,200,8.9,False,
+59.9,429,0.545,,"{""error"":""busy, retry later"",""request_id"":""ed84c275-6455-4cdb-83cc-03367bf46c07""}"
+60.9,200,4.045,False,
+64.9,429,0.254,,"{""error"":""busy, retry later"",""request_id"":""79ffdbeb-d940-4971-add5-5b1263e9bef9""}"
+65.9,429,0.029,,"{""error"":""busy, retry later"",""request_id"":""bdc941dd-e2b3-4466-83b6-9abaad54b14d""}"
+66.9,429,0.049,,"{""error"":""busy, retry later"",""request_id"":""db276272-bb82-4fdd-b8e6-45a44dc2e30d""}"
+67.9,429,0.051,,"{""error"":""busy, retry later"",""request_id"":""0b486456-8bb1-4795-8d39-ffe514d92325""}"
+68.9,429,0.076,,"{""error"":""busy, retry later"",""request_id"":""bab72df2-2d8e-42a1-81f2-1bfbee729c9d""}"
+69.9,429,0.052,,"{""error"":""busy, retry later"",""request_id"":""e26fcb19-f4a3-4fde-9bd6-6c96994ee381""}"
+70.9,429,0.059,,"{""error"":""busy, retry later"",""request_id"":""bf4ea8c5-f775-41b8-8900-b914ab2165de""}"
+71.9,429,0.124,,"{""error"":""busy, retry later"",""request_id"":""ef24f8ce-0ec8-4ae2-874c-ae5d907cd3ad""}"
+72.9,429,0.041,,"{""error"":""busy, retry later"",""request_id"":""9e4653ee-28c7-468f-8473-4d8495e539a1""}"
+73.9,429,0.285,,"{""error"":""busy, retry later"",""request_id"":""c4361ee7-5520-44cf-bdcf-12d96670ab80""}"
+74.9,429,0.497,,"{""error"":""busy, retry later"",""request_id"":""b27fa2de-2a73-469c-867c-b3065141bd53""}"
+75.9,200,6.723,False,
+82.6,200,5.864,False,
+88.5,200,5.894,False,
