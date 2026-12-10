@@ -2,7 +2,7 @@
  "title": "RAG Monitoring",
  "uid": "rag-monitoring",
  "schemaVersion": 39,
- "version": 1,
+ "version": 2,
  "refresh": "5s",
  "time": {
   "from": "now-15m",
@@ -280,6 +280,84 @@
    "fieldConfig": {
     "defaults": {
      "unit": "short"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 11,
+   "type": "stat",
+   "title": "Qdrant vector count",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "max(collections_vector_total)",
+     "legendFormat": "vectors",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 0,
+    "y": 40
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "short"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 12,
+   "type": "timeseries",
+   "title": "Qdrant query latency (avg, per node)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "rest_responses_avg_duration_seconds{endpoint=\"/collections/{collection_name}/points/query\",status=\"200\"}",
+     "legendFormat": "{{instance}}",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 12,
+    "y": 40
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "s"
+    },
+    "overrides": []
+   }
+  },
+  {
+   "id": 13,
+   "type": "timeseries",
+   "title": "Qdrant storage (container disk usage)",
+   "datasource": "Prometheus",
+   "targets": [
+    {
+     "refId": "A",
+     "expr": "sum by (name) (container_fs_usage_bytes{name=~\".*qdrant.*\"})",
+     "legendFormat": "{{name}}",
+     "datasource": "Prometheus"
+    }
+   ],
+   "gridPos": {
+    "h": 8,
+    "w": 12,
+    "x": 0,
+    "y": 48
+   },
+   "fieldConfig": {
+    "defaults": {
+     "unit": "bytes"
     },
     "overrides": []
    }
