@@ -1,0 +1,461 @@
+[
+ {
+  "id": 1,
+  "category": "simple",
+  "question": "What risks are covered under the motor insurance policy?",
+  "reference": "Loss of or damage to the motor car and accessories by accidental external means; fire, external explosion, self-ignition, lightning or frost; burglary, house-breaking or theft; malicious act; riot, strike; flood, hail, wind, hurricane, cyclone, tornado or typhoon; earthquake, volcanic eruption or other convulsion of nature; and transit by air, road, rail, inland waterway, lift or elevator. Also third-party liability and medical expenses.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 1
+   }
+  ],
+  "response": "The policy covers the following risks:\n\n1. **Accidental external damage** to the motor car and its accessories.  \n2. **Fire, external explosion, self‑ignition, lightning or frost**.  \n3. **Burglary, house‑breaking or theft**.  \n4. **Malicious acts**.  \n5. **Riot, strike**.  \n6. **Flood, hail, wind, hurricane, cyclone, tornado or typhoon**.  \n7. **Earthquake, volcanic eruption or other convulsion of nature**.  \n8. **Damage while in transit** by air, road, rail, inland waterway, lift or elevator.  \n\nThese are the risks explicitly listed in the policy for which the company will indemnify the insured.",
+  "abstained": false,
+  "retrieved_contexts": [
+   "UBL INSURERS. L D IMI1T Ef MOTOR INSURANCE (PRIVATE CAR) LIMITATIONS AS TO USE Use only for social domestic and pleasure purposes and for insured’s business, The Policy does not cover use for hire or reward or for organized racing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for any purpose in connection with the Motor Trade. DRIVER: ANY OF THE FOLLOWING (a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE PURCHASE AGREEMENT. (b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED'S ORDER WITH HIS/HER PERMISSION. Provided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence. IMPORTANT NOTICE - I THE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE ANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH THE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY.” IMPORTANT NOTICE - Il The Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an additional premium paid. 1. Television Radio Tape Recorder Record Changer Air Conditioner Any other item, which is not supplied as standard accessory by manufacturers. PARON TRANSFER OF INTEREST This Policy is not transferable to any other person(s) unless the Company's written consent has been obtained. If the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor Vehicles Act, 1939. If the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do. MARKET VALUE CLAUSE ie It is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect",
+   "CWJBL_ INSURERS LIMIT E D 126-C, Jami Commercial, Street No. 14, Phase-VIl, DHA, Karachi, Pakistan. UAN: 111-845-111 Fax: (92-21) 35314504 www.ublinsurers.com, uilcomplain@ublinsurers.com Private Car Policy Whereas the insured by a proposal and declaration dated as stated in the schedule which shall be the basis of this contract and is deemed to be incorporated herein has applied to the Company for the insurance hereinafter contained and has paid or agreed to pay the premiun as consideration for such insurance in respect of accident loss or damage occurring during the Period of Insurance. Now this Policy Witnesseth: That subject to the Terms Exceptions and Conditions contained herein or endorsed or otherwise expressed hereon SECTION 1 - LOSS OR DAMAGE 4. The Company will indemnify the insured against loss of or damage to the Motor Car and / or its accessories whilst thereon by (a) accidental external means (b) _ fire external explosion self-ignition or lightning or frost (C) _ burglary, house-breaking or theft (d) malicious act (e) riot, strike (f) flood, hail, wind, hurricane, cyclone, tornado, or typhoon (g) earthquake volcanic eruption or other convulsion of nature and (h) whilst in transit by air, road rail inland waterway, lift or elevator. 2. The company shall not be liable to make any payment in respect of (a) consequential loss depreciation wear and tear mechanical or electrical break downs failures or breakage (b) damage to tyres and battery unless the Motor Car is damaged at the same time, in such cases the liability of the company is limited to 50 per cent of the cost of the replacement and (c) loss arising from theft or criminal misappropriations or criminal breach of trust by Insured's Driver or a Known person. 3. In the event of the Motor Car being disabled by reason of loss or damage covered under this policy the company will bear the reasonable cost of protection and removal to the nearest repairers and of redelivery to the insured but not exceeding in all Rs. 500 in respect of any one accident. 4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:- (a) _ the estimated cost of such repair does not exceed Rs. 500 (b) the",
+   "Motor Cycle) not belonging to him and not hited to him under a hire purchase agreement. 5. _ Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and condition of this policy in so far as they can apply. x 6. The Company may at its own option (A) arrange for representation at any Inquest or Fatal Inquiry in respect of any death which may be the subject of indemnity under this Section and (B) undertake, the defence of proceedings in any Court of law in respect of any act or alleged offence causing or relating to any event which may be the subject of indemnity under this Section. SECTION Ill - MEDICAL EXPENCES ’ ' The Company will pay to the Insured the reasonable medical expenses not exceeding Rs. 700 in-respect of any one accident incurred in connection with any bodily injury by violent accident external and visible means sustained by the Insured or any occupant of the Motor Car as the direct and immediate result of an accident to the Motor Car. AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY Nothing in this Policy or any endorsement hereon shall affect the right of any person indemnified by this Policy or any other person to recover an amount under or by virtue of the provisions of the-Motor Vehicles Act 1939, Section 96. \" BUT the Insured shall repay to the Company all sums paid by the Company which the Company would not have been liable to pay but for the said provisions. ‘ ca a dad et Ra aE aaa ath ca incl el aie et ere a eee A TE"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.774
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.77
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.769
+   }
+  ],
+  "request_id": "eec3b23b-2ed1-4304-95f1-f19ace4c27bb",
+  "latency_s": 0.992,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 6,
+  "category": "simple",
+  "question": "What depreciation rate applies to replacements for a vehicle aged 25 to 36 months?",
+  "reference": "30 percent.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3
+   }
+  ],
+  "response": "The depreciation rate for a vehicle aged **25 to 36 months** is **30 %** of the replacement value. [ubl_motor p.3]",
+  "abstained": false,
+  "retrieved_contexts": [
+   "contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect of any such part shall be limited to: (i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held for repair or (ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer's works plus the reasonable cost of transport otherwise than by air to the country in which the vehicle is held for repair and any omg import duties &/or charges which may be compulsorily incurred and (b) the reasonable cost of fitting such parts. as ey It is further declared and agreed that if in the event of any claim for loss &/or damage, the insured’s estimate of value stated in the schedule hereto is less than the full market value (which includes such components as customs duty and sales tax), the liability of the Company for such loss or damage to the vehicle or parts thereof will be reduced in the same proportion which the insured’s estimate of value stated in the Schedule hereto bears to the market value at the time of loss. Nothing in this endorsement shall affect the allowance for depreciation of the vehicle or parts thereof as is normally made on used vehicles. Subject otherwise to the Terms, Exceptions, Conditions and Limitations of the Policy. DEPRECIATION CLAUSE (APPLICABLE ON ALL REPLACEMENTS) It is a condition of this i nsurance that in the event of claim, following rates of depreciation will be poled on all replacements. including glass and plastic items. The charge of depreciation is from year of manufacturing of vehicle and not the year of registration. Age of Vehicle Depreciation 0-6 Months 05% 7-12 Months 10% 13-24 Months 20% 25-36 Months 30% 37-48 Months 40% v 49-60 Months 50% Older than 60 Months | 60% SA A, AS ae IL",
+   "defence or settlement of any claim or to prosecute in the name of the Insured for its own benefit any claim for indemnity or damages or otherwise and shall have full discretion in the conduct of any proceedings or in the settlement of any claim and the etn shall oNere all such information and assistance as the Company may require. 3. The Company may at its own option repair reinstate or replace the Motor Car or any part thereof and/or its accessories or may pay in cash the amount of the loss or damage and the liability of the Company shall not exceed the actual value of the parts damaged_or lost plus the reasonable cost of fitting and shall in no case exceed the Insured’s estimate of the value of the Motor Car (including accessories thereon) as specified in the Schedule or the value of the Motor Car (including accessories thereon) at thetime of the loss or damage whichever is the less. 4. The Insured shall take all reasonable steps to safeguard the Motor Car from loss or damage and to maintain it in efficient condition and the Company shall have at all times free and full access to examine the Motor Car or any part thereof or any driver or employee of the Insured. In the event of any accident or breakdown the Motor Car shall not be left unattended without proper ‘precautions being taken to prevent further damage or loss and if the Motor Car be driven before the necessary repairs are effected ery extennion of the damage or any further damage to the Motor Car shall be entirely at the Insured’s own risk. . 5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such event will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be cancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the insured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has",
+   "CWJBL_ INSURERS LIMIT E D 126-C, Jami Commercial, Street No. 14, Phase-VIl, DHA, Karachi, Pakistan. UAN: 111-845-111 Fax: (92-21) 35314504 www.ublinsurers.com, uilcomplain@ublinsurers.com Private Car Policy Whereas the insured by a proposal and declaration dated as stated in the schedule which shall be the basis of this contract and is deemed to be incorporated herein has applied to the Company for the insurance hereinafter contained and has paid or agreed to pay the premiun as consideration for such insurance in respect of accident loss or damage occurring during the Period of Insurance. Now this Policy Witnesseth: That subject to the Terms Exceptions and Conditions contained herein or endorsed or otherwise expressed hereon SECTION 1 - LOSS OR DAMAGE 4. The Company will indemnify the insured against loss of or damage to the Motor Car and / or its accessories whilst thereon by (a) accidental external means (b) _ fire external explosion self-ignition or lightning or frost (C) _ burglary, house-breaking or theft (d) malicious act (e) riot, strike (f) flood, hail, wind, hurricane, cyclone, tornado, or typhoon (g) earthquake volcanic eruption or other convulsion of nature and (h) whilst in transit by air, road rail inland waterway, lift or elevator. 2. The company shall not be liable to make any payment in respect of (a) consequential loss depreciation wear and tear mechanical or electrical break downs failures or breakage (b) damage to tyres and battery unless the Motor Car is damaged at the same time, in such cases the liability of the company is limited to 50 per cent of the cost of the replacement and (c) loss arising from theft or criminal misappropriations or criminal breach of trust by Insured's Driver or a Known person. 3. In the event of the Motor Car being disabled by reason of loss or damage covered under this policy the company will bear the reasonable cost of protection and removal to the nearest repairers and of redelivery to the insured but not exceeding in all Rs. 500 in respect of any one accident. 4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:- (a) _ the estimated cost of such repair does not exceed Rs. 500 (b) the"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.712
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.586
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.573
+   }
+  ],
+  "request_id": "85c6c93b-4b23-4e89-b184-c7aa667b04e0",
+  "latency_s": 0.838,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 11,
+  "category": "complex",
+  "question": "Who is allowed to drive my insured car?",
+  "reference": "The insured, and any other person driving on the insured's order with permission, provided that person holds a licence to drive the car or has held one and is not disqualified from holding one.",
+  "sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3
+   }
+  ],
+  "response": "The policy permits the following people to drive the insured vehicle:\n\n1. **The insured person themselves** – they may drive the car.  \n2. **A private motor car not belonging to the insured and not hired to them under a hire‑purchase agreement** – the insured may also drive such a vehicle.  \n3. **Any other person who is driving on the insured’s order with the insured’s permission** – provided that this person holds a valid licence to drive the motor car (or has held one and is not disqualified from holding or obtaining a licence) [ubl_motor p.3].",
+  "abstained": false,
+  "retrieved_contexts": [
+   "UBL INSURERS. L D IMI1T Ef MOTOR INSURANCE (PRIVATE CAR) LIMITATIONS AS TO USE Use only for social domestic and pleasure purposes and for insured’s business, The Policy does not cover use for hire or reward or for organized racing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for any purpose in connection with the Motor Trade. DRIVER: ANY OF THE FOLLOWING (a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE PURCHASE AGREEMENT. (b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED'S ORDER WITH HIS/HER PERMISSION. Provided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence. IMPORTANT NOTICE - I THE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE ANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH THE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY.” IMPORTANT NOTICE - Il The Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an additional premium paid. 1. Television Radio Tape Recorder Record Changer Air Conditioner Any other item, which is not supplied as standard accessory by manufacturers. PARON TRANSFER OF INTEREST This Policy is not transferable to any other person(s) unless the Company's written consent has been obtained. If the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor Vehicles Act, 1939. If the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do. MARKET VALUE CLAUSE ie It is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect",
+   "GENERAL EXCEPTIONS The Company shall not be liable under this Policy in respect of (1) any accident loss damage and / or liability caused sustained or incurred outside the Geographical Area (2) any claim arising out of any contractual liability (3) any accident loss ‘damage and / or liability caused sustained or incurred whilst any Motor Car in respect of or in connection with which Insurance is granted under this Policy is (a) being used otherwise than-in accordance with the Limitations as to Use or (b) being driven by any person other than a driver. (4) (a) any accidental loss‘or damage to any property whatsoever or any loss or expense whatsoever resulting or arising therefrom or any consequential loss. (b) any liability of whatsoever nature directly or indirectly caused by or contributed to by or. arising from ionising radiations or contamination by radio-activity from any nuclear fuel or from any nuclear waste from the combustion of nuclear fuel. For the purposes of this exception combustion shall include any self-sustaining process of nuclear fission. (5) any accidental loss damage or liability directly or indirectly caused by or contributed to by or arising from nuclear weapons material. (6) any accidental loss damage and/or liability caused sustained or incurred after any variation in termination of the Insured’s interest in the Motor Car. The company shall not be liable in respect of any accident loss damage and/or liability directly or indirectly proximately or remotely occasioned by contributed to by or traceable to or arising out of or in connection with war invasion the act of foreign enemies hostilities or warlike operations (whether before or after declaration of war) civil war, mutiny, civil commotion assuming the proportions of or amounting to a popular rising military rising rebellion revolution insurrection miiitary or usurped power or any act of any person acting on behalf of or in connection with any organisation with activities directed towards the overthrow by force of the Government de jure or de facto or to the influencing of it by terrorism or violence or by any direct or indirect consequences of any of the said occurrences and except under Section II-1 (a) of this Policy whilst the Insured or any person driving with the general knowledge and consent of the Insured is under",
+   "Motor Cycle) not belonging to him and not hited to him under a hire purchase agreement. 5. _ Inthe event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and condition of this policy in so far as they can apply. x 6. The Company may at its own option (A) arrange for representation at any Inquest or Fatal Inquiry in respect of any death which may be the subject of indemnity under this Section and (B) undertake, the defence of proceedings in any Court of law in respect of any act or alleged offence causing or relating to any event which may be the subject of indemnity under this Section. SECTION Ill - MEDICAL EXPENCES ’ ' The Company will pay to the Insured the reasonable medical expenses not exceeding Rs. 700 in-respect of any one accident incurred in connection with any bodily injury by violent accident external and visible means sustained by the Insured or any occupant of the Motor Car as the direct and immediate result of an accident to the Motor Car. AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY Nothing in this Policy or any endorsement hereon shall affect the right of any person indemnified by this Policy or any other person to recover an amount under or by virtue of the provisions of the-Motor Vehicles Act 1939, Section 96. \" BUT the Insured shall repay to the Company all sums paid by the Company which the Company would not have been liable to pay but for the said provisions. ‘ ca a dad et Ra aE aaa ath ca incl el aie et ere a eee A TE"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.715
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 2,
+    "score": 0.691
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.682
+   }
+  ],
+  "request_id": "a54bd53d-dcb2-4727-91b3-3b0f3e31b6f8",
+  "latency_s": 1.135,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 16,
+  "category": "unanswerable",
+  "question": "What is the annual premium for a private car policy?",
+  "reference": null,
+  "sources": [],
+  "response": "Mere paas available policy documents mein is sawal ka jawab nahi hai.",
+  "abstained": true,
+  "retrieved_contexts": [
+   "contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect of any such part shall be limited to: (i) _ the price quoted in the latest catalogue or price list issued by the Manufacturer or his Agents for the country in which the vehicle is held for repair or (ii) if no such catalogue or Price list exists the price list obtaining at the manufacturer's works plus the reasonable cost of transport otherwise than by air to the country in which the vehicle is held for repair and any omg import duties &/or charges which may be compulsorily incurred and (b) the reasonable cost of fitting such parts. as ey It is further declared and agreed that if in the event of any claim for loss &/or damage, the insured’s estimate of value stated in the schedule hereto is less than the full market value (which includes such components as customs duty and sales tax), the liability of the Company for such loss or damage to the vehicle or parts thereof will be reduced in the same proportion which the insured’s estimate of value stated in the Schedule hereto bears to the market value at the time of loss. Nothing in this endorsement shall affect the allowance for depreciation of the vehicle or parts thereof as is normally made on used vehicles. Subject otherwise to the Terms, Exceptions, Conditions and Limitations of the Policy. DEPRECIATION CLAUSE (APPLICABLE ON ALL REPLACEMENTS) It is a condition of this i nsurance that in the event of claim, following rates of depreciation will be poled on all replacements. including glass and plastic items. The charge of depreciation is from year of manufacturing of vehicle and not the year of registration. Age of Vehicle Depreciation 0-6 Months 05% 7-12 Months 10% 13-24 Months 20% 25-36 Months 30% 37-48 Months 40% v 49-60 Months 50% Older than 60 Months | 60% SA A, AS ae IL",
+   "CWJBL_ INSURERS LIMIT E D 126-C, Jami Commercial, Street No. 14, Phase-VIl, DHA, Karachi, Pakistan. UAN: 111-845-111 Fax: (92-21) 35314504 www.ublinsurers.com, uilcomplain@ublinsurers.com Private Car Policy Whereas the insured by a proposal and declaration dated as stated in the schedule which shall be the basis of this contract and is deemed to be incorporated herein has applied to the Company for the insurance hereinafter contained and has paid or agreed to pay the premiun as consideration for such insurance in respect of accident loss or damage occurring during the Period of Insurance. Now this Policy Witnesseth: That subject to the Terms Exceptions and Conditions contained herein or endorsed or otherwise expressed hereon SECTION 1 - LOSS OR DAMAGE 4. The Company will indemnify the insured against loss of or damage to the Motor Car and / or its accessories whilst thereon by (a) accidental external means (b) _ fire external explosion self-ignition or lightning or frost (C) _ burglary, house-breaking or theft (d) malicious act (e) riot, strike (f) flood, hail, wind, hurricane, cyclone, tornado, or typhoon (g) earthquake volcanic eruption or other convulsion of nature and (h) whilst in transit by air, road rail inland waterway, lift or elevator. 2. The company shall not be liable to make any payment in respect of (a) consequential loss depreciation wear and tear mechanical or electrical break downs failures or breakage (b) damage to tyres and battery unless the Motor Car is damaged at the same time, in such cases the liability of the company is limited to 50 per cent of the cost of the replacement and (c) loss arising from theft or criminal misappropriations or criminal breach of trust by Insured's Driver or a Known person. 3. In the event of the Motor Car being disabled by reason of loss or damage covered under this policy the company will bear the reasonable cost of protection and removal to the nearest repairers and of redelivery to the insured but not exceeding in all Rs. 500 in respect of any one accident. 4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:- (a) _ the estimated cost of such repair does not exceed Rs. 500 (b) the",
+   "UBL INSURERS. L D IMI1T Ef MOTOR INSURANCE (PRIVATE CAR) LIMITATIONS AS TO USE Use only for social domestic and pleasure purposes and for insured’s business, The Policy does not cover use for hire or reward or for organized racing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for any purpose in connection with the Motor Trade. DRIVER: ANY OF THE FOLLOWING (a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE PURCHASE AGREEMENT. (b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED'S ORDER WITH HIS/HER PERMISSION. Provided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining such a licence. IMPORTANT NOTICE - I THE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE ANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH THE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS AND RIGHT OF RECOVERY.” IMPORTANT NOTICE - Il The Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an additional premium paid. 1. Television Radio Tape Recorder Record Changer Air Conditioner Any other item, which is not supplied as standard accessory by manufacturers. PARON TRANSFER OF INTEREST This Policy is not transferable to any other person(s) unless the Company's written consent has been obtained. If the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor Vehicles Act, 1939. If the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do. MARKET VALUE CLAUSE ie It is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that in the event of loss or damage to the vehicle and/or its accessories for which the company shall be liable necessitating the supply of a Part, the liability of the company in respect"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.727
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 1,
+    "score": 0.726
+   },
+   {
+    "doc_id": "ubl_motor",
+    "page": 3,
+    "score": 0.721
+   }
+  ],
+  "request_id": "36ce66dd-7221-47b4-8373-ece5702ca67b",
+  "latency_s": 1.004,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 21,
+  "category": "simple",
+  "question": "Is loss caused by terrorism covered under the home policy?",
+  "reference": "No. The Terrorism Exclusion Clause excludes any loss, damage or expense directly or indirectly caused by an act of terrorism, and the burden of proving that a loss is covered is on the insured.",
+  "sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 4
+   }
+  ],
+  "response": "No. The policy explicitly excludes any loss, damage or expense that is directly or indirectly caused by an act of terrorism, regardless of any other contributing cause. This exclusion is stated in the Terrorism Exclusion Clause of the policy. [ubl_home p.4]",
+  "abstained": false,
+  "retrieved_contexts": [
+   "TERRORISM EXCLUSION CLAUSE Notwithstanding any provision to the contrary within this policy or any endorsement thereto, this Policy does not cover any loss, damage or expense of whatsoever nature directly or indirectly caused by, resulting from, happening through or in connection with any act of terrorism, regardness of any other cause contributing concurrently or in any other sequence to the loss, damage or expence. For the purpose of this exclusion, terrorism means an act of violence or an act dangerous to human life, tangible or intangible properly or infrastructure with the intension of effect to influence any government or put the public or any section of the public in fear In any action suit or other proceeding where the insurer alleges that by reason of this definition a loss, damage or expence is not covered by this policy, the burden of proving that such loss, damage or expense is covered shall be upon the insured.",
+   "dispossession or during * temporary dispossession. ii) This insurance does not cover loss or damage directly or indirectly caused by or arising from br in consequence of or contributed to by ionising radiations or contamination by radioactivity from any nuclear fuel or from any nuclear waste from the‘combustion of nuclear fuel. For the purposes of this Condition I (ii) only” 5 combustion shall include any’self-sustaining process of nuclear fission, I This insurance does not cover any loss, damage, cost of expense of whatsoever nature directly or indirectly caused by, resulting from, happening through, arising ‘out of, or in connection with any of the under mentioned occurrences regardless of any other cause or event contributing concurrently or in any other sequence to the loss, damage, cost or expense, (8) War, invasion, act of foreign enemy, hostilities or warlike operations phase rar a Orchant on doy carla: (0) Mutiny, civil commotion assuming the proportions of or amounting to a popuiar rising, military rising, insurrection, 33 rebellion, revolution, military or usurped power, martial law or state of siege or any of the events or causes which , <etermine the proclamation or maintenance of martial law or state of siege. (©). Any act of terrorism — For the purpose of this endorsement an act of terrorism means an act, including but sch limited to the use of force or violence and/or the threat thereof, or an act harmful to human life, tangible or intangible property or infrastructure, of any person or group(s)-of persons, whether acting alone or on behalf of or in connection with any organisation(s) or government(s), committed for political, religious, ideological or similar purposes including the intention to influence any government and/or to put the public, or any section of the public, in fear. PTO.",
+   "It is hereby declared and agreed that notwithstanding anything herein contained to the contrary the insurance by (Teer NOS. ...sssssssssesseecscsnccnessessssessneeneonees of) this policy shall, subject to the special conditions hereinafter contained, extend to includ: LOSS OR DAMAGE to the property described in the schedule directly caused by:- A. Hail, Snow, Wind, Hurricane, Cyclone,Tornado or Typhoon; and/or B. _ Rain, provided the building(s) in respect of which the claim is made or containing the property in respect of which the claim is made is so damaged by any of the perils specified in A supra as to admit rain water to the interior of the said building(s); and/or C. Flood, which shall mean:- 1, _ The overflowing or deviation from their normal channels of either natural or artificial water courses and 2. Any flow sf accumulation of water on the ground except when such flow or accumulation be of water emitted from any water supply main tap, pipe, valve or the like. Provided nothing herein shall be deemed to cover stocks &/or contents in open &/or in open sided sheds &/or in open side buildings, underground tanks in the open, containing solvents, fuel, oils, chemicals or any otherliquid. Provided alvvays that all the condition of this policy shall apply (except in so far as they may be hereby expressly varied) and that any reference therein to loss or damage by fire shall be deemed to apply also to loss or damage directly caused by any of the perils which this insurance extends to include by_virtue of the above mentioned clause. No consequential loss or damage of any kind or description, nor any loss for damage caused by confiscation wilful; destruction by Government or any Municipal or Local Authority is covered under this policy. In the event of the Insured making any claim for loss or damage under this policy in respect of the above mentioned perils they, must (if so required by the Company) prove that the loss or damage was occasioned by or through or in consequence of the said perils. “It is understood and agreed that each and every loss under the above mentioned perils shall be subject to a deductible of Rs. 25,000/-.”"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 4,
+    "score": 0.785
+   },
+   {
+    "doc_id": "ubl_home",
+    "page": 9,
+    "score": 0.737
+   },
+   {
+    "doc_id": "ubl_home",
+    "page": 14,
+    "score": 0.733
+   }
+  ],
+  "request_id": "dfc3f799-d37b-4169-b841-f7b97112dd42",
+  "latency_s": 1.01,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 27,
+  "category": "exclusions",
+  "question": "What does the burglary and house breaking endorsement not cover?",
+  "reference": "Theft by the insured's family, business staff, domestic servants or persons lawfully on the premises; loss connected with natural convulsions, war, riot, strike, civil commotion or rebellion; medals, coins, curiosities, manuscripts, money, securities and business books unless specifically included; loss while premises are unoccupied over 30 consecutive days or used otherwise than stated; and yards, gardens or outbuildings unless included in the Schedule.",
+  "sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 12
+   }
+  ],
+  "response": "The burglary and house‑breaking endorsement explicitly excludes coverage for:\n\n* Theft or attempted theft committed by **employees, family members, business staff, domestic servants, or any person lawfully on the premises**.  \n* Loss or damage that is **directly or indirectly caused by, or traceable to, natural disasters or other “acts of nature”** such as hurricanes, volcanic eruptions, earthquakes, convulsions of nature, invasions, acts of foreign enemies, hostilities or war‑like operations (including civil war, strike, riot, civil commotion, mutiny, rebellion, military or usurped power), or any direct or indirect consequences of those events.  \n\nThese exclusions are listed in the endorsement text and are intended to limit the insurer’s liability to thefts that are not carried out by the insured’s own employees or lawful occupants and to exclude damage arising from the specified catastrophic events.",
+  "abstained": false,
+  "retrieved_contexts": [
+   "BURGLARY AND HOUSE BREAKING ENDORSEMENT Attached to and forming part of Policy No. If at any time during the Period of Insurance stated in the Schedule hereto or during any further Period for which the Company may accept payment for the renewal of this Policy. ii) The property insured or any part thereof described and included in the Schedule hereto whilst contained in the Premises described in the said Schedule shall be lost, by theft consequent upon actual forcible and violent entry upon the said premises or committed by any person or persons (other than employees) feloniously concealed thereon, or There shall arise any damage to the said Property insured or to the Premises, falling to be borne by the insured, due to any such theft as aforesaid or any attempt thereat, The Company will pay or make good to the insured; Loss or damage to the extent of the market value-at time of the loss (not including profit of any kind) and/ or , The net cost of repairing such damage but not exceeding in respect of any one item specified in the Schedule the Sum Insured thereon nor in respect of damage to the Premises five percent of the Total Sum Insured nor in the whole during any one period of insurance such Total Sum Insured. Provided always that this Policy shall not extend to nor cover:- Loss or damage due to any such theft as aforesaid or to any attempt threat by any of the insured’s family, business staff or domestic servants, or any person lawfully on:the Premises. Loss destruction or damage directly or indirectly proximately or remotely occasioned by, contributed to by or traceable to or arising out of orin connection with Hurricane, Volcanic Eruption, Earthquake other convulsion of nature, invasion, Act of Foreign Enemies, Hostilities or Warlike Operations (whether before or after declaration of War) Civil War, Strike,Riot, Civil Commotion, Mutiny, Rebellion Military or Usurped Power or by any direct or indirect consequences of any of the said occurrences and in the event of any claim hereunder that the Insured shall prove the accident loss damage and/or liability arose independently of and was in no way connected with or occasion by or contributed to by/or traceable to any of the said occurrences or any consequence",
+   "MALICIOUS DAMAGE ENDORSEMENT ENDORSEMENT No. EXTENDING THE INSURANCE under Riot and Strike Endorsement N oes inthe name of - - and declared to form part thereof as if written or printed thereon. It is hereby agreed and declared that the insurance under the said Riot and Strike Endorsement shall extent to include MALICIOUS DAMAGE which for the purpose of this extension shall mean. Loss of or damage to the property insured directly caused by the malicious act of any person (whether or not'such act is commited in the course of a distrubance of the public peace) not being an act amounting to or committed in connection with an occurrence mentioned in Special Condition II of the said Riot and Strike Endrosement. But the company shall not be liable under this extension for any loss or damage by fire or explosion nor for any loss or damage arising out of or in the course of burglary, housebreaking, theft or larceny or any attempt thereat or caused by any person taking part therein. Provided always that all condition and provisos of the said Riot and Striket Endorsement shall apply to this extension as if they had been incorporated herein. MD - 190313",
+   "has been in force. y g V 1f the property hereby insured shall at the breaking out of any fire or at the commencement of any destruction of or damage to such property by any other peril insured against by this Endorsement be collectively of greater value than the sum insured thereon, the Insured shall be considered as being his own insurer for the difference and shall bear a ratable share of the amount of the loss accordingly. Every item if more than One, of me Policy shall be separately subject to this condition: PROVIDED that it is hereby further expressly agreed and declared that ~ @ All the Conditions of this Policy shall apply in all respects to die insurance granted by this extension save in so far as the same are expressly varied by the above Special Conditions and any reference of fire in the Conditions of the Policy shall be deemed to include the perils hereby insured against. @ The Special Conditions herein shall apply only to the insurance granted by this extension and the Conditions of the Policy shall apply in all respects tothe insurance granted by the Policy asf this Endorsement had Deh ce ae ee JAP March 2013, TAP-PC-SO1"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 12,
+    "score": 0.687
+   },
+   {
+    "doc_id": "ubl_home",
+    "page": 5,
+    "score": 0.685
+   },
+   {
+    "doc_id": "ubl_home",
+    "page": 10,
+    "score": 0.666
+   }
+  ],
+  "request_id": "3082d199-af50-4b06-9d2f-1d3949358305",
+  "latency_s": 1.043,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 32,
+  "category": "unanswerable",
+  "question": "What is the sum insured for accidental medical expenses under the domestic air travel policy?",
+  "reference": null,
+  "sources": [],
+  "response": "Mere paas available policy documents mein is sawal ka jawab nahi hai.",
+  "abstained": true,
+  "retrieved_contexts": [
+   "Exclusions - Personal Accident: What It Does Not Cover? The Company shall not be liable to make any payment under this benefit in connection with or in respect of any expenses whatsoever incurred by the Insured in connection with or in respect of: 1. Accidents due to mental disorders or disturbances of consciousness, strokes, fits or convulsions which affect the entire body and pathological disturbances caused by mental reaction to the same; 2. Damage to health caused by curative measures, radiations, infection, poisoning except where these arise from an accident; 3. Any payment under this benefit whereby the Company’s liability would exceed the sum payable in the event of death; 4. Any other claim after a claim for death has been admitted by the Company and becomes payable; 5. Any claim which arises out of an accident connected with the operation of an aircraft or which occurs during parachuting except when the Insured is flying as a passenger on a multi-engine, commercial aircraft; 6. Any claim arising out of an accident related to pregnancy or childbirth, venereal Disease or infirmity; 7. Any claim related directly or indirectly to any disease, physical defect, infirmity or illness which existed before the start of trip; 8. Any claim if the Insured engages in any activity where this policy states that person accident cover is excluded; 9. Any exclusion mentioned in the ‘General Exclusions’ section of this Policy Accidental Medical Expenses: What It Covers? The Company shall compensate the insured for any expenses incurred for availing emergency accidental medical hospitalization to the insured during the period of Insurance, but are not due to a pre-existing condition & not exceeding the sum covered mentioned in the attached in policy schedule of benefits for this specific cover and subject to the applicable deductible excess in respect of this benefit each and every loss. Please note that this is not a private medical Insurance policy and does not provide cover for elective or non- emergency procedures. Medical Expenses: Costs incurred for necessary medical treatment undergone during the trip less the deductible excess stated in the schedule. For the purpose of these benefits, treatment shall be deemed to include only the following: 1. Emergency Accidental medical hospitalization in a local hospital at the place the Insured is staying",
+   "Benefits: Accidental Death: What It Covers? The Company shall compensate the Insured or his nominee (in case of death of the Insured) for any accidental Injury suffered by the Insured during the Period of Insurance whilst on a Trip, as per Table of Benefits appended below, but not exceeding the Sum Insured, for the following: I. Death of the Insured: If such an Injury results in his death within one year from the date of the accident. II. Permanent Disablement of the Insured: If such an Injury results in the permanent impairment of the Insured’s physical capabilities, provided such impairment occurs within one year of the accident. Table of Benefits: Benefits (expressed in percentage of Sum Insured): Contingency Per Cent of Accidental Death Sum Insured Payable 1. Accidental Death 100% 2. Loss of two limbs or both eyes or one Limb and one eye 100% 3. Loss of speech and hearing (both ears) 100% 4. Loss of speech 50% 3. Loss of arm above the elbow 50% 4. Loss of arm below the elbow 45% 5. Permanent total deafness (both ears) 50% 6. Permanent total deafness (one ear) 25% 7. Loss of one eye 50% 8. Loss of thumb 17.5% 9. Loss of index finger 7.5% 10. Loss of any other finger 5% 11. Loss of leg above knee 50% 12. Loss of leg below knee 35% 13.Loss of great toe 5% 14. Loss of any other toe 3% 15. Other permanent total disablement 5%",
+   "Domestic air travel Policy Wordings Definition: Accident / Accidental: means a sudden, unforeseen, uncontrollable and unexpected physical event to the Insured caused by external, violent and visible means occurring under the circumstances described in a Hazard applicable. Accidental death: means loss of life due to an accident as determined by a physician or medical practitioner Forcibly Snatch: means to make a sudden effort to seize something, as with the hand; grab (usually followed by at). Checked In Baggage: means a piece of baggage which was checked in and in the custody of a Common Carrier and for which a claim check has been issued to You by a Common Carrier. Common Carrier: Any commercial public airline Cover trip: A covered trip shall mean a trip undertaken by the Insured outside his usual city of residence. The Covered Trip commences when the Insured starts the direct journey from home to the exit point of his usual city of residence and ceases when the Insured first returns home. The maximum duration of anyone Covered Trip must not exceed 7 days Deductible: means the deductible is the amount paid out of pocket by the policy holder before an insurance provider will pay any expenses. Effective Date of Coverage: means is the date stated on the policy as the trip departure date"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 5,
+    "score": 0.803
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 4,
+    "score": 0.803
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 1,
+    "score": 0.798
+   }
+  ],
+  "request_id": "9f39a464-5c5d-4524-9b5b-c27cf002a96b",
+  "latency_s": 1.12,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 36,
+  "category": "irrelevant",
+  "question": "What is the price of Bitcoin today?",
+  "reference": null,
+  "sources": [],
+  "response": "Mere paas available policy documents mein is sawal ka jawab nahi hai.",
+  "abstained": true,
+  "retrieved_contexts": [
+   "in each shop) shall not be deemed a breach of this warranty provided that the I per cent allowance shall in no instance include more than six gallons of petrol or other volatile spirit. Warranted that, during the currency of this policy, no inflammable liquid having a flash point below. 150°F (close test) or paints or vaiiishes or disinfectant liquids or insecticides or turpentine or thinners in sealed tins or drums having a flash point below73°F (close test) or kerosene be stored in excess of six gallons or I per cent of the total value of the stock (or, in the case of a building embracing a number of retail shops, in excess of 1 percent of the value of the stock in each shop), whichever is less. Warranted that, during the currency of this policy, no inflammable liquid having a flash point below 150°F (close test) or paints or vamishes or disinfectants liquids or insecticides or turpentineor thinners having a flash-point below 73°F (close test) or kerosene be stored in excess of forty gallons which quantity must always be kept in properly closed tins. Warranted that, during the currency of this policy, no portion of the premises herein described, be used for the manufacture or the deposit of merchandise. Warranted that, during the currency of this policy, the said stove and/or fireplace be securely set in masonry or concrete and protected by a metal fender, the flue or chimney being of pucca or iron construction and free from contact with wood work, Warranted that,during the currency of this policy, the said premises are silent, no part of the machinery being used for the purpose of manufacture, all raw material, stock in process and finished goods being remoyed from the premises to which this insurance applies. INDUSTRIAL AND/OR MANUFACTURING RISKS Warranted that, during the currency of this policy, no process of manufacture be carried on between the hours of 9.00 RM and 5.00A.M. Warranted that,during the currency of this policy, no process of manufacture be carried on by artificial light, other than electric light.",
+   "FORM A Attached to Policy No. Godowns Night Work Electric Light ci Warranted that during the currency of this policy, no goods other than piece-goods, umbrellas, umbrella fittings, yams, and/or twist and all textile fabrics in bales and/or cases and/or metals in blocks, slabs or otherwise un- manufactured and/or ores, be stored in the building(s) to which the insurance applies. Pieces and parcels of old iron and other metals which can no longer be used as manufactured goods and are tobe melted and worked up again,may be deemed to be and be rated as ‘Metals in blocks or slabs.” Tin and Teme Plates and Sheets are not to be deemed, unmanufactured metals. ‘Warranted that, during the currency of this policy, neither hazardous goods be stored nor hazardous trade or process be carried on in the building(s) to which this insurance applies. Warranted that, during the currency of this policy, no cotton and other vegetable fibre, jute, coir, celluloid or celluloid goods or inflammable liquid having a flash point below 150°F (65\"C) (close test) or paints or varnishes or disinfectants liquids or insecticides or turpentine or _thinners in sealed tins or drums having a flash point below 73°F (23°C) (close test) or kerosene, be stored in the building(s) to which this insurance applies. Warranted that during the currency of this policy no cotton and/or cotton waste and other vegetable fibre in other than fully pressed bales, or any other hazardous goods be stored in the buildings to which this insurance applies. Warranted that during the currency of this policy no jute, in other than fully pressed bales, or any other hazardous goods be stored in the buildings to which this insurance applies. Warranted that during the currency of this policy, no hazardous goods be contained in the building(s) to whichthis insurance applies. ‘The presence of hazardous goods not exceeding 1 per cent of the total value of the stock (or, in the case of a building enibracing a number of retail shops, not exceeding 1 per cent of the value of the stock in each shop) shall not be deemed a breach of this warranty provided that the I per cent allowance shall in no instance include more than six gallons of petrol or other volatile spirit. Warranted that, during the",
+   "cases, the original certificate of the carrier or complaint, reporting the occurrence of the loss/accident must be furnished. Medical Expense Limit for Covid-19 - USD Up to 25,000 50,000 100,000 PKR PKR PKR 7 705.00 987.00 1,128.00 14 1,409.25 1,973.25 2,255.25 21 2,114.25 2,960.25 3,383.25 1 month 3,121.50 4,369.50 4,994.25 2 month 6,242.25 8,739.75 9,987.75 3 month 9,263.25 12,968.25 14,820.75 sum insured but limited to US$ 2,500 Coverage for \"Coronavirus - Covid -19 would be included in actual Pay additional premium for getting extra coverage according to following"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_home",
+    "page": 11,
+    "score": 0.472
+   },
+   {
+    "doc_id": "ubl_home",
+    "page": 11,
+    "score": 0.461
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 3,
+    "score": 0.451
+   }
+  ],
+  "request_id": "d9e605c8-9d8b-4b30-bec7-29794009acca",
+  "latency_s": 0.057,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 41,
+  "category": "cross_doc",
+  "question": "What is the difference between domestic and international travel insurance coverage?",
+  "reference": "Domestic covers trips within Pakistan outside the city of residence, up to 7 days, with a maximum insured age of 65. International covers trips outside Pakistan, up to 62 or 92 days, with a maximum insured age of 85. International adds trip cancellation, emergency evacuation, repatriation, passport loss and delayed departure at 8 hours. Domestic offers accidental medical expenses, CNIC or license loss up to PKR 1,000, laptop loss and delay compensation at 2 hours.",
+  "sources": [
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 1
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 3
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 1
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 2
+   }
+  ],
+  "response": "**Domestic travel insurance (Pakistan only)**  \n- Covers the insured while travelling **within Pakistan** (excluding the city of residence).  \n- The period of cover is up to a maximum of **7 consecutive days**.  \n- The policy limits and benefits are defined for incidents that occur inside the country, such as inclement weather delays, injuries, or illnesses that arise during the trip.  \n- The definition of “Inpatient” and “Injury” is limited to events that happen during the domestic journey.  \n\n**International travel insurance (outside Pakistan)**  \n- Covers the insured while travelling **outside the usual country of residence (Pakistan)**.  \n- The period of cover is up to a maximum of **62 or 92 consecutive days** abroad, depending on the purchased programme.  \n- The policy includes broader medical coverage: hospitalization, surgery, medical fees, and pharmaceuticals abroad, with limits and deductibles specified in the selected schedule.  \n- It also covers serious illnesses, serious injuries, epidemics, pandemics, and COVID‑19 related events that occur during the overseas trip.  \n- The definition of “Insured Means” and “Immediate Family Member” is expanded to include the insured’s spouse, parents, and dependent children (up to 18 years).  \n\nIn short, domestic coverage is limited to Pakistan, a short 7‑day period, and focuses on basic travel incidents, whereas international coverage extends outside Pakistan, allows longer stays (62/92 days), and provides comprehensive medical and emergency assistance for a wider range of health and travel events.",
+  "abstained": false,
+  "retrieved_contexts": [
+   "Inclement Weather: means any severe weather condition which delays the scheduled arrival or departure of a Common Carrier. Injury: A medical problem caused by a sudden and severe external reason beyond the control of the Insured, within the validity period of this policy Insured Means: The person whose name is in the insurance policy issued within the validity period Inpatient: means treatment for which the insured person has to stay in a Hospital for more than 24 hours for a covered event and/ or declared as an inpatient Geographical coverage: Pakistan except the city of residence Laptop: means a wireless portable personal computer with a flat-panel screen comprising the laptop hardware, battery charger and suitable for use while travelling. Original Purchase Price: means the purchase price of Your Product specified on the tax invoice, inclusive of GST but does not include any additional accessories Premium: mean is the amount of money that an individual or business must pay for an Insurance policy Period of cover: As per purchased insurance programme up to a maximum of 7 consecutive days within the Pakistan territory Policy: means the Insurance contract, the Policy Schedule, and any attached enrollment forms, endorsements, or riders Policy Schedule: means the Policy Schedule attached to and forming part of the Policy.",
+   "Policy Wordings Definition: Insured Means: The person whose name is in the insurance policy issued within the validity period of this Agreement and notified to the Company as the acquisitor of the enclosed Medical and Travel Assistance Package before his/her travel Immediate Family Member Shall Mean: Spouse, parents and dependent children (up to 18 years) “Epidemic” An epidemic is the rapid spread of infectious disease to a large number of people in a given population within a short period of time, usually two weeks or less. Geographical coverage: Outside country of residence (Pakistan) Period of cover: As per purchased insurance programme up to a maximum of (62 or 92 consecutive days) abroad Maximum Insured Age: 85 years need Usual Country of Residence Means: The country where the Policy was issued by the Company Usual Place of Residence Means: The home or residence of an Insured in the Usual Country of Residence (Pakistan) Illness: Any change in health diagnosed and confirmed by a legally recognised doctor during the life of the policy and which is not comprised in either of the two groups below: - Congenital disease: that exists at the moment of birth as a consequence of hereditary factors or complaints acquired during pregnancy. - Pre-existing disease/ medical condition: that the Insured suffered prior to the date of taking out the insurance. “Pre-existing disease/ medical condition” means: 1. An ongoing injury, medical or dental condition of which the Insured is aware, or related complication the Insured has, or the symptoms of which the Insured is aware; 2. A medical or dental condition that is currently being, or has been investigated, or treated by a health professional (including dentist or chiropractor) at any time in the past, prior to policy purchase; 3. Any condition for which the Insured takes prescribed medicine; 4. Any condition for which the Insured has had surgery; 5. Any condition for which the Insured see a medical specialist; This definition of pre-existing medical condition applies to the Insured, his travelling companion(s), dependant(s) or any other person.",
+   "Serious illness: A change in health that requires admission to hospital and which, in the opinion of the Company’s medical team, which involves risk of death Injury: A medical problem caused by a sudden and severe external reason beyond the control of the Insured, within the validity period of this policy Serious injury: An injury, which in the opinion of the Company’s medical team, which involves risk of death “Pandemic” A pandemic is defined as “an epidemic occurring worldwide, or over a very wide area, crossing international boundaries and usually affecting a large number of people Cover: Consequent upon an unforeseen event happening during the course of a journey outside the Usual Country of Residence, the Company will provide the Insured with the immediate material assistance as specified under the benefits set out in this Policy, provided that the event does not occur outside the Geographical Limits Cover trip: A covered trip shall mean a trip undertaken by the Insured outside his usual country of residence. The Covered Trip commences when the Insured starts the direct journey from home to the exit point of his usual country of residence and ceases when the Insured first returns home. The maximum duration of anyone Covered Trip must not exceed 62 days or 92 days Coronavirus disease: Coronavirus disease (COVID-19) is an infectious disease caused by a newly discovered coronavirus. Most people infected with the COVID-19 virus will experience mild to moderate respiratory illness and recover without requiring special treatment Benefits: 1) Medical expenses and Hospitalization abroad In the event of illness or injury of the insured occurring outside the Usual Country of Residence, The Company will meet the usual, customary, necessary and reasonable costs of hospitalization, surgery, medical fees and pharmaceutical products, prescribed by the attending doctor. The Company’s medical team will maintain the telephone contacts necessary with the centre and with the doctors attending to the Insured to supervise the provision of proper health care. This cover is subject to a limit of (According to selected schedule) per Insured per year, and in the aggregate with a deductible of (According to the selected schedule) each and every claim. Any miscellaneous service required by the Insured not covered through this policy shall remain at his own charge. The Company shall pay for"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 2,
+    "score": 0.744
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 1,
+    "score": 0.742
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 2,
+    "score": 0.728
+   }
+  ],
+  "request_id": "2a3664d4-dfb0-4080-99a2-4ea357ba66e2",
+  "latency_s": 0.971,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ },
+ {
+  "id": 46,
+  "category": "cross_doc",
+  "question": "How do the domestic and international travel policies treat pre-existing medical conditions?",
+  "reference": "Both exclude them. Domestic excludes claims related to illness or defects that existed before the trip and any pre-existing condition. International defines pre-existing conditions broadly, including anything treated, investigated or medicated before the policy, and excludes illness or injury existing before the inception date.",
+  "sources": [
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 5
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 11
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 1
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 20
+   }
+  ],
+  "response": "Mere paas available policy documents mein is sawal ka jawab nahi hai.",
+  "abstained": true,
+  "retrieved_contexts": [
+   "Policy Wordings Definition: Insured Means: The person whose name is in the insurance policy issued within the validity period of this Agreement and notified to the Company as the acquisitor of the enclosed Medical and Travel Assistance Package before his/her travel Immediate Family Member Shall Mean: Spouse, parents and dependent children (up to 18 years) “Epidemic” An epidemic is the rapid spread of infectious disease to a large number of people in a given population within a short period of time, usually two weeks or less. Geographical coverage: Outside country of residence (Pakistan) Period of cover: As per purchased insurance programme up to a maximum of (62 or 92 consecutive days) abroad Maximum Insured Age: 85 years need Usual Country of Residence Means: The country where the Policy was issued by the Company Usual Place of Residence Means: The home or residence of an Insured in the Usual Country of Residence (Pakistan) Illness: Any change in health diagnosed and confirmed by a legally recognised doctor during the life of the policy and which is not comprised in either of the two groups below: - Congenital disease: that exists at the moment of birth as a consequence of hereditary factors or complaints acquired during pregnancy. - Pre-existing disease/ medical condition: that the Insured suffered prior to the date of taking out the insurance. “Pre-existing disease/ medical condition” means: 1. An ongoing injury, medical or dental condition of which the Insured is aware, or related complication the Insured has, or the symptoms of which the Insured is aware; 2. A medical or dental condition that is currently being, or has been investigated, or treated by a health professional (including dentist or chiropractor) at any time in the past, prior to policy purchase; 3. Any condition for which the Insured takes prescribed medicine; 4. Any condition for which the Insured has had surgery; 5. Any condition for which the Insured see a medical specialist; This definition of pre-existing medical condition applies to the Insured, his travelling companion(s), dependant(s) or any other person.",
+   "4. X – Ray, diagnostic tests, provided these pertain to the diagnosed Diseases due to which hospitalization was deemed necessary; Exclusion – Emergency Accidental Medical: What It Does Not Cover? In addition to the General Exclusions listed in this Policy this coverage section shall not cover:  Any treatment of any disease, sickness or illness; or  Any Outpatient treatment  services, supplies, or treatment, including any period of Hospital confinement, which were not recommended, approved, and certified as Medically Necessary by a Physician; or  routine physicals or other examinations where there are no objective indications of impairment in normal health, and laboratory diagnostic or X-ray examinations except in the course of a disability established by the prior call or attendance of a Physician; or  elective, cosmetic, or plastic surgery, except as a result of an Injury caused by a covered Accident while our Policy is in force; or  dental care, except as a result of Injury caused by Accident to Sound Natural Teeth while this Policy is in effect; or  expenses incurred in connection with weak, strained, or flat feet, corns, calluses, or toenails; or  the diagnosis and treatment of acne; or  deviated septum, including sub mucous resection and/or other surgical correction thereof; or  organ transplants that are considered experimental in nature; or  well child care including exams and immunizations; or  expenses which are not exclusively medical in nature; or  eyeglasses, contact lenses, hearing aids, and examination for the prescription or fitting thereof, unless Injury or no sickness cover has caused impairment of vision or hearing; or  treatment provided in a government Hospital or services for which no charge is normally made; or  mental, nervous, or emotional disorders or rest cures; or  pregnancy and all related conditions, including services and supplies related to the diagnosis or treatment of infertility or other problems related to inability to conceive a child; birth control, including surgical procedures and devices; or  medical expenses covered under any workers’ compensation or similar policy; or  medical expenses incurred as the result of alcohol and/or drug abuse, addiction or overdose; or  therapeutic services unless conclusive scientific evidence proves, , that it improves health outcome  Any exclusion mentioned in the ‘General",
+   "17) Escort of dependent children: In the event of dependent children aged less than 17 years old being left unattended further to an insured accident or illness, the Assistance Company will arrange and pay for one way airplane economy transportation or 1st Class Rail ticket for them to their place of residence. Qualified attendant will be provided without charge, if required. 18) Transport or Repatriation in case of illness or Accident: In the event of an accident or sudden illness, the Company will take charge the costs of transferring or repatriating the Insured to a properly equipped health centre or to his/her usual country of residence. The Company, through its medical team, will decide which health centre the Insured is transferred to or whether repatriation is necessary, depending on the situation or gravity of the state the latter is in. Afterwards, the Company’s medical team will maintain the telephone contacts necessary with the medical centre and with the doctors attending to the Insured, and on the basis thereof will decide whether to transfer or repatriate the Insured, and on the most suitable means of transport to use. For minor or less serious illnesses or accidents, which in the opinion of the medical team do not require repatriation, transfer will be performed in ambulance or another means of transport, to the place where adequate medical assistance can be provided. The Insured will not be transported from one hospital to the other without getting the attending doctor to approve the medical report. This assistance is not a first-aid, it is secondary assistance 19) Location and forwarding of baggage and personal effects: The Company will furnish the Insured with advice on reporting the robbery or loss of his/her baggage and personal possessions, and will collaborate in arrangements for locating them. In the event that the aforesaid possessions should be recovered, the Company will take charge of forwarding them to the place of the trip planned by the Insured or to his/her usual country of residence. In this event, the Insured is under an obligation to return the compensation received for the loss in accordance with this policy. 20) Permanent total Disability due to Accident (Common Carrier): 1) This shall be deemed to consist of the permanent anatomic loss or lack of functionality or"
+  ],
+  "pred_sources": [
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 1,
+    "score": 0.771
+   },
+   {
+    "doc_id": "ubl_travel_domestic",
+    "page": 6,
+    "score": 0.763
+   },
+   {
+    "doc_id": "ubl_travel_international",
+    "page": 7,
+    "score": 0.749
+   }
+  ],
+  "request_id": "b8d3cbbe-8c28-4be8-8beb-de0be240a3fb",
+  "latency_s": 0.731,
+  "attempts": 1,
+  "status": 200,
+  "error": null,
+  "config": {
+   "collection": null,
+   "top_k": null
+  }
+ }
+]
